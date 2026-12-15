@@ -8,9 +8,9 @@ body {
   justify-content: center;
   align-items: center;
   /* background-color: #f3f4f6; */
-  background-image: url("../pictures/background_sit.PNG");
+  /* background-image: url("../pictures/background_sit.PNG");
   background-size: 100% calc(100% - 140px);
   background-position: 0 80px;
-  background-repeat: no-repeat;
+  background-repeat: no-repeat; */
   background-color: #f7f8fa;
 }
