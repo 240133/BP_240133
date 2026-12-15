@@ -110,3 +110,10 @@ footer p {
   color: #a3a7ae;
   text-align: center;
 }
+
+@media (max-width: 480px) {
+  header img {
+  height: 50px;
+  }
+}
+
