@@ -83,3 +83,27 @@ velikost nebude fixni ale meni se podle obsahu */
 .actions .search_button:hover {
   opacity: 0.8;
 }
+
+/* layout pro tabulku */
+
+table {
+  border-collapse: collapse;
+  font-family: Arial;
+  font-size: 13px;
+}
+
+th {
+  text-align: left;
+}
+
+th,
+td {
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #e5e7eb;
+  padding: 10px;
+}
+
+table img {
+  width: 10px;
+}
