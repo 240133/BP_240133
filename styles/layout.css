@@ -24,9 +24,11 @@ main h1 {
   display: inline;
 }
 
-.actions button,
+/* nastaveni pro vsechny prvky v actions radku */
+
 .actions input,
-.actions select {
+.actions select,
+.actions button {
   margin-right: 6px;
   margin-bottom: 10px;
   padding-top: 10px;
@@ -41,11 +43,21 @@ main h1 {
   background-color: white;
 }
 
-.actions button,
+/* fixni velikost input a select */
+
 .actions input,
 .actions select {
   box-sizing: border-box;
-  width: 150px;
+  width: 160px;
+}
+
+/* buttony pro přidání položky a hledat jsou občas zbytečně velké,
+velikost nebude fixni ale meni se podle obsahu */
+
+.actions button {
+  cursor: pointer;
+  padding-left: 16px;
+  padding-right: 16px;
 }
 
 .actions .add_button {
