@@ -86,15 +86,28 @@ velikost nebude fixni ale meni se podle obsahu */
 
 /* layout pro tabulku */
 
+.table_card {
+  background-color: white;
+  border-radius: 15px;
+  /* jelikož je tabulka v divu table_card, který má 
+  border-radius, tabulka by přesahovala ven a nebyly 
+  by oblé okraje. Pomocí overflow: hidden se přesahující 
+  části skryjí a okraje zůstanou oblé */
+  overflow: hidden; 
+  box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.08);
+}
+
 table {
   border-collapse: collapse;
   font-family: Arial;
   font-size: 14px;
+  width: 100%;
 }
 
 table th {
   text-align: left;
   color: #6b7280;
+  background-color: #f9fafb;
 }
 
 table th,
