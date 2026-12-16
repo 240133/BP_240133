@@ -4,19 +4,19 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ústavy, budovy, druhy zařízení | Evidence zařízení, sítí a DNS domén</title>
+    <title>Sítě | Evidence zařízení, sítí a DNS domén</title>
     <style></style>
-    <link rel="stylesheet" href="styles/general.css">
-    <link rel="stylesheet" href="styles/header.css">
-    <link rel="stylesheet" href="styles/sidebar.css">
-    <link rel="stylesheet" href="styles/layout.css">
+    <link rel="stylesheet" href="../styles/general.css">
+    <link rel="stylesheet" href="../styles/header.css">
+    <link rel="stylesheet" href="../styles/sidebar.css">
+    <link rel="stylesheet" href="../styles/layout.css">
   </head>
 
   <body>
 
     <header>
       <div class="left_section">
-        <img src="pictures/vut_logo.svg" alt="Logo VUT v Brně">
+        <img src="../pictures/vut_logo.svg" alt="Logo VUT v Brně">
       </div>
 
       <div class="middle_section">
@@ -28,8 +28,8 @@
           <p class="current_user_name">Dominik Baričák</p>
           <p class="current_user_role">Administrátor</p>
         </div>
-        <a class="logout_button" href="index.html">
-          <img src="icons/odhlasit.svg">
+        <a class="logout_button" href="../index.html">
+          <img src="../icons/odhlasit.svg">
           <p>Odhlásit</p>
         </a>
       </div>
@@ -39,42 +39,42 @@
       <span class="sidebar_description">Evidence</span>
 
       <a class="sidebar_link" href="vyzadujici_pozornost.html">
-        <img src="icons/vyzadujici_pozornost.svg" alt="">
+        <img src="../icons/vyzadujici_pozornost.svg" alt="">
         <span class="sidebar_text">Vyžadující pozornost</span>
         <span class="sidebar_count_warning">6</span>
       </a>
 
       <a class="sidebar_link" href="zarizeni.html">
-        <img src="icons/zarizeni.svg" alt="">
+        <img src="../icons/zarizeni.svg" alt="">
         <span class="sidebar_text">Zařízení</span>
         <span class="sidebar_count">148</span>
       </a>
 
-      <a class="sidebar_link" href="site.html">
-        <img src="icons/site.svg" alt="">
+      <a class="sidebar_link_current_page" href="site.html">
+        <img src="../icons/site.svg" alt="">
         <span class="sidebar_text">Sítě</span>
         <span class="sidebar_count">23</span>
       </a>
 
       <a class="sidebar_link" href="dns_domeny.html">
-        <img src="icons/dns_domeny.svg" alt="">
+        <img src="../icons/dns_domeny.svg" alt="">
         <span class="sidebar_text">DNS domény</span>
         <span class="sidebar_count">37</span>
       </a>
 
       <a class="sidebar_link" href="osoby.html">
-        <img src="icons/osoby.svg" alt="">
+        <img src="../icons/osoby.svg" alt="">
         <span class="sidebar_text">Osoby</span>
         <span class="sidebar_count">52</span>
       </a>
 
-      <a class="sidebar_link_current_page" href="ustavy_budovy_druhy.html">
-        <img src="icons/ustavy_budovy_druhy.svg" alt="">
+      <a class="sidebar_link" href="ustavy_budovy_druhy.html">
+        <img src="../icons/ustavy_budovy_druhy.svg" alt="">
         <span class="sidebar_text">Ústavy, budovy,<br>druhy zařízení</span>
       </a>
 
       <a class="sidebar_link" href="uzivatele_role.html">
-        <img src="icons/uzivatele.svg" alt="">
+        <img src="../icons/uzivatele.svg" alt="">
         <span class="sidebar_text">Uživatelé a role</span>
         <span class="sidebar_count">4</span>
       </a>
@@ -83,7 +83,16 @@
     </nav>
 
     <main>
-      <h1>Ústavy, budovy, druhy zařízení</h1>
+      <h1>Sítě</h1>
+
+      <div class="actions">
+        <button class="add_button">Přidat síť</button>
+        <form class="filters">
+          <input type="text" placeholder="Hledat">
+
+          <button class="search_button">Hledat</button>
+        </form>
+      </div>
     </main>
 
   </body>
