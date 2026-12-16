@@ -89,21 +89,35 @@ velikost nebude fixni ale meni se podle obsahu */
 table {
   border-collapse: collapse;
   font-family: Arial;
-  font-size: 13px;
+  font-size: 14px;
 }
 
-th {
+table th {
   text-align: left;
+  color: #6b7280;
 }
 
-th,
-td {
+table th,
+table td {
   border-bottom-width: 1px;
   border-bottom-style: solid;
   border-bottom-color: #e5e7eb;
-  padding: 10px;
+  padding: 12px;
+}
+
+.gray_smaller_cell {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.sap_ip_mac_addresses {
+  font-family: Consolas, "Courier New", monospace;
+  color: #690e1c;
+  line-height: 1.4;
 }
 
 table img {
   width: 10px;
 }
+
+
