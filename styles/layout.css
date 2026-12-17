@@ -154,6 +154,7 @@ table td {
   width: 20px;
   font-size: 13px;
   color: #9ca3af;
+  text-align: right;
 }
 
 .gray_smaller_cell {
