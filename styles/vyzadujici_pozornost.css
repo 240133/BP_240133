@@ -1,2 +1,43 @@
+/* vlastnosti tabulek specifické pro vyzadujici_pozornost.html */
 
+.table_title {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  padding-top: 18px;
+  padding-bottom: 18px;
+  padding-right: 16px;
+  padding-left: 16px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.table_title img {
+  height: 20px;
+}
+
+/* vlastnosti popover okna specifická pro vyzadujici_pozornost.html */
+
+.popover_window_title {
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.popover_window_name {
+  margin-top: 4px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.popover_window_input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+}
 

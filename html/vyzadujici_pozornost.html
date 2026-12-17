@@ -84,13 +84,13 @@
     </nav>
 
     <main>
-      
+
       <h1>Vyžadující pozornost</h1>
 
       <div class="more_tables_side_by_side">
-        
+
           <div class="table_card">
-            <div class="table_title_with_image">
+            <div class="table_title">
               <img src="../icons/vyzadujici_pozornost.svg" alt="">
               <span>Domény s blížícím se koncem předplatného</span>
             </div>
@@ -101,36 +101,58 @@
                   <th>Název</th>
                   <th>Konec předplatného</th>
                   <th>Stav</th>
+                  <th></th>
                 </tr>
               </thead>
-          
+
               <tbody>
                 <tr>
                   <td class="number_cell">1</td>
                   <td>konference-uamt.cz</td>
                   <td>10. 12. 2026</td>
                   <td><span class="red_tag">Vypršelo</span></td>
+                  <td class="buttons_cell">
+                    <button popovertarget="1">
+                      <img src="../icons/prodlouzit.svg" alt="Změnit konec předplatného">
+                    </button>
+                  </td>
                 </tr>
                 <tr>
                   <td class="number_cell">2</td>
                   <td>robotika-fekt.cz</td>
                   <td>28. 12. 2026</td>
                   <td><span class="yellow_tag">Za 15 dní</span></td>
+                  <td class="buttons_cell">
+                    <button>
+                      <img src="../icons/prodlouzit.svg" alt="Změnit konec předplatného">
+                    </button>
+                  </td>
                 </tr>
                 <tr>
                   <td class="number_cell">3</td>
                   <td>ueen-projekty.cz</td>
                   <td>31. 12. 2026</td>
                   <td><span class="yellow_tag">Za 18 dní</span></td>
+                  <td class="buttons_cell">
+                    <button>
+                      <img src="../icons/prodlouzit.svg" alt="Změnit konec předplatného">
+                    </button>
+                  </td>
                 </tr>
                 <tr>
                   <td class="number_cell">4</td>
                   <td>mereni-lab.cz</td>
                   <td>9. 1. 2027</td>
                   <td><span class="yellow_tag">Za 27 dní</span></td>
+                  <td class="buttons_cell">
+                    <button>
+                      <img src="../icons/prodlouzit.svg" alt="Změnit konec předplatného">
+                    </button>
+                  </td>
                 </tr>
                 <tr>
                   <td class="number_cell">5</td>
+                  <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
@@ -140,9 +162,11 @@
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
+                  <td>&nbsp;</td>
                 </tr>
                 <tr>
                   <td class="number_cell">7</td>
+                  <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
@@ -152,9 +176,11 @@
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
+                  <td>&nbsp;</td>
                 </tr>
                 <tr>
                   <td class="number_cell">9</td>
+                  <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
@@ -164,9 +190,11 @@
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
+                  <td>&nbsp;</td>
                 </tr>
                 <tr>
                   <td class="number_cell">11</td>
+                  <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
@@ -176,9 +204,11 @@
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
+                  <td>&nbsp;</td>
                 </tr>
                 <tr>
                   <td class="number_cell">13</td>
+                  <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
@@ -188,9 +218,11 @@
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
+                  <td>&nbsp;</td>
                 </tr>
                 <tr>
                   <td class="number_cell">15</td>
+                  <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
@@ -200,9 +232,11 @@
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
+                  <td>&nbsp;</td>
                 </tr>
                 <tr>
                   <td class="number_cell">17</td>
+                  <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
@@ -212,9 +246,11 @@
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
+                  <td>&nbsp;</td>
                 </tr>
                 <tr>
                   <td class="number_cell">19</td>
+                  <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
                   <td>&nbsp;</td>
@@ -222,9 +258,9 @@
               </tbody>
             </table>
           </div>
-        
+
           <div class="table_card">
-            <div class="table_title_with_image">
+            <div class="table_title">
               <img src="../icons/vyzadujici_pozornost.svg" alt="">
               <span>Zařízení s končící zárukou</span>
             </div>
@@ -237,7 +273,7 @@
                   <th>Stav</th>
                 </tr>
               </thead>
-          
+
               <tbody>
                 <tr>
                   <td class="number_cell">1</td>
@@ -356,6 +392,19 @@
               </tbody>
             </table>
           </div>
+      </div>
+
+      <!-- okno pro změnu konce předplatného -->
+      <div popover id="1" class="popover_window">
+        <form method="get">
+          <p class="popover_window_title">Konec předplatného</p>
+          <p class="popover_window_name">konference-uamt.cz</p>
+          <input class="popover_window_input" type="date" name="konec_predplatneho" value="2026-12-10">
+          <div class="popover_buttons">
+            <button type="button" class="popover_cancel_button" popovertarget="1">Zrušit</button>
+            <button type="submit" class="popover_save_button">Uložit</button>
+          </div>
+        </form>
       </div>
 
     </main>
