@@ -9,8 +9,8 @@ main {
   /* main je vysoký jako okno obrazovky bez hlavičky (80px) */
   box-sizing: border-box;
   height: calc(100vh - 80px);
-  /*
-  nadpis, filtry a tabulku dáme pod sebe pomocí flex.
+  /* 
+  nadpis, filtry a tabulku dáme pod sebe pomocí flex. 
   použitím flex dosáhneme toho, že v případě, že se tabulka nevejde
   do okna prohlížeče, tak se její velikost zmenší a nepřeteče mimo main
   */
@@ -33,6 +33,10 @@ main h1 {
 .filters {
   display: inline;
 }
+
+
+
+
 
 /* nastaveni pro vsechny prvky v actions radku */
 
@@ -94,15 +98,48 @@ velikost nebude fixni ale mění se podle obsahu */
   opacity: 0.8;
 }
 
+/* přidání další položky, a href bude vypadat jako zbytek tlačítek 
+pravidla jsou stejná jako pro buttony, akorát a href nastavíme 
+display: inline-block; a text-decoration: none; */
+
+
+.actions .add_link {
+  display: inline-block;
+  text-decoration: none;
+  margin-right: 6px;
+  margin-bottom: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 16px;
+  padding-right: 16px;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 10px;
+  font-size: 14px;
+  background-color: #c24638;
+  border-color: #c24638;
+  color: white;
+  transition: 0.10s;
+  cursor: pointer;
+}
+
+.actions .add_link:hover {
+  opacity: 0.8;
+}
+
+
+
+
+
 /* layout pro tabulky */
 
 .table_card {
   background-color: white;
   border-radius: 15px;
   box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.08);
-  /* overflow: auto; --- jelikož je tabulka v divu table_card,
-    který má border-radius, tabulka by přesahovala ven a nebyly
-    by oblé okraje. Pomocí overflow: auto se přesahující
+  /* overflow: auto; --- jelikož je tabulka v divu table_card, 
+    který má border-radius, tabulka by přesahovala ven a nebyly 
+    by oblé okraje. Pomocí overflow: auto se přesahující 
     části skryjí a okraje zůstanou oblé. Navíc v případě, že
     se obsah tabulky nevejde, objeví se posuvníky */
   overflow: auto;
@@ -176,6 +213,10 @@ table img {
   vertical-align: middle;
 }
 
+
+
+
+
 /* barevné štítky */
 .green_tag,
 .yellow_tag,
@@ -204,22 +245,37 @@ table img {
   color: #b91c1c;
 }
 
+
+
+
+
 /* způsob jak realizovat více tabulek vedle sebe ve stejném poměru */
 
 .more_tables_side_by_side {
   display: flex;
   column-gap: 20px;
-  /* min-height: 0; ---
+  /* min-height: 0; --- 
   dovolí flexbox prvku se zmenšit pod velikost sveho obsahu */
   min-height: 0;
 }
 
-/* flex: 1; ---
-každá table_card bude mít flex: 1; tudíž budou všechny
+/* flex: 1; --- 
+každá table_card bude mít flex: 1; tudíž budou všechny 
 table_card poměrově stejně velké */
 .more_tables_side_by_side .table_card {
   flex: 1;
 }
+
+/* flex: 1; --- 
+každá form_card bude mít flex: 1; tudíž budou všechny 
+form_card poměrově stejně velké */
+.more_tables_side_by_side .form_card {
+  flex: 1;
+}
+
+
+
+
 
 /* společné vlastnosti pro všechny popover okna */
 
