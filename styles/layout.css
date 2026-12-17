@@ -10,7 +10,10 @@ main {
   box-sizing: border-box;
   height: calc(100vh - 80px);
   /* 
-  nadpis, filtry a tabulku dáme pod sebe pomocí flex */
+  nadpis, filtry a tabulku dáme pod sebe pomocí flex. 
+  použitím flex dosáhneme toho, že v případě, že se tabulka nevejde
+  do okna prohlížeče, tak se její velikost zmenší a nepřeteče mimo main
+  */
   display: flex;
   flex-direction: column;
   padding-top: 30px;
@@ -99,8 +102,9 @@ velikost nebude fixni ale mění se podle obsahu */
   box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.08);
   /* overflow: auto; --- jelikož je tabulka v divu table_card, 
     který má border-radius, tabulka by přesahovala ven a nebyly 
-    by oblé okraje. Pomocí overflow: hidden se přesahující 
-    části skryjí a okraje zůstanou oblé */
+    by oblé okraje. Pomocí overflow: auto se přesahující 
+    části skryjí a okraje zůstanou oblé. Navíc v případě, že
+    se obsah tabulky nevejde, objeví se posuvníky */
   overflow: auto;
 }
 
@@ -158,4 +162,33 @@ table button:hover {
 table img {
   height: 16px;
   vertical-align: middle;
+}
+
+/* barevné štítky, např. stav domény (aktivní, brzy vyprší, vypršelo).
+   společný tvar mají všechny tři, liší se jen barvou */
+.green_tag,
+.yellow_tag,
+.red_tag {
+  padding-top: 3px;
+  padding-bottom: 3px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.green_tag {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.yellow_tag {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.red_tag {
+  background-color: #fee2e2;
+  color: #b91c1c;
 }
