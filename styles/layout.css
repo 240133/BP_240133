@@ -94,6 +94,31 @@ velikost nebude fixni ale mění se podle obsahu */
   opacity: 0.8;
 }
 
+/* tlačítko Přidat v nadpisu tabulky u ústavů, budov, druhy zařízení */
+
+.table_title_with_button button {
+  padding-top: 7px;
+  padding-bottom: 7px;
+  padding-left: 13px;
+  padding-right: 13px;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.table_title_with_button .add_button {
+  background-color: #c24638;
+  border-color: #c24638;
+  color: white;
+  transition: 0.10s;
+}
+
+.table_title_with_button .add_button:hover {
+  opacity: 0.8;
+}
+
 /* layout pro tabulky */
 
 .table_card {
@@ -147,11 +172,19 @@ table td {
 }
 
 .table_title_with_button {
-
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-right: 16px;
+  padding-left: 16px;
+  font-size: 16px;
+  font-weight: bold;
 }
 
 .number_cell {
-  width: 20px;
+  width: 15px;
   font-size: 13px;
   color: #9ca3af;
   text-align: right;
@@ -220,9 +253,9 @@ table img {
   color: #b91c1c;
 }
 
-/* způsob jak realizovat dvě tabulky vedle sebe ve stejném poměru */
+/* způsob jak realizovat více tabulek vedle sebe ve stejném poměru */
 
-.two_tables_side_by_side {
+.more_tables_side_by_side {
   display: flex;
   column-gap: 20px;
   /* min-height: 0; --- 
@@ -233,7 +266,10 @@ table img {
 /* flex: 1; --- 
 každá table_card bude mít flex: 1; tudíž budou všechny 
 table_card poměrově stejně velké */
-.two_tables_side_by_side .table_card {
+.more_tables_side_by_side .table_card {
   flex: 1;
 }
+
+
+
 
