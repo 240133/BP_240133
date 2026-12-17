@@ -29,7 +29,7 @@
           <p class="current_user_role">Administrátor</p>
         </div>
         <a class="logout_button" href="../index.html">
-          <img src="../icons/odhlasit.svg">
+          <img src="../icons/odhlasit.svg" alt="">
           <p>Odhlásit</p>
         </a>
       </div>
@@ -92,6 +92,223 @@
 
           <button class="search_button">Hledat</button>
         </form>
+      </div>
+
+      <div class="table_card">
+        <table>
+          <thead>
+            <tr>
+              <th>Název</th>
+              <th>VLAN ID</th>
+              <th>IPv4 rozsah</th>
+              <th>IPv6 rozsah</th>
+              <th>Výchozí brána</th>
+              <th>Použití</th>
+              <th></th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Učebny – studenti</td>
+              <td>110</td>
+              <td class="mac_ip_gateway_address_cell">147.229.52.0/24</td>
+              <td class="mac_ip_gateway_address_cell">2001:67c:1220:52::/64</td>
+              <td class="mac_ip_gateway_address_cell">147.229.52.1</td>
+              <td>Počítače studentů v učebnách</td>
+              <td>
+                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              </td>
+            </tr>
+            <tr>
+              <td>Učebny – vyučující</td>
+              <td>111</td>
+              <td class="mac_ip_gateway_address_cell">147.229.53.0/26</td>
+              <td class="mac_ip_gateway_address_cell">2001:67c:1220:53::/64</td>
+              <td class="mac_ip_gateway_address_cell">147.229.53.1</td>
+              <td>Počítače vyučujících</td>
+              <td>
+                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              </td>
+            </tr>
+            <tr>
+              <td>Servery ÚAMT</td>
+              <td>120</td>
+              <td class="mac_ip_gateway_address_cell">147.229.50.0/25</td>
+              <td class="mac_ip_gateway_address_cell">2001:67c:1220:50::/64</td>
+              <td class="mac_ip_gateway_address_cell">147.229.50.1</td>
+              <td>Serverovna SE1.102</td>
+              <td>
+                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              </td>
+            </tr>
+            <tr>
+              <td>Správa sítě</td>
+              <td>10</td>
+              <td class="mac_ip_gateway_address_cell">10.10.0.0/24</td>
+              <td class="mac_ip_gateway_address_cell">—</td>
+              <td class="mac_ip_gateway_address_cell">10.10.0.1</td>
+              <td>Správa switchů a AP</td>
+              <td>
+                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              </td>
+            </tr>
+            <tr>
+              <td>Wi-Fi hosté</td>
+              <td>200</td>
+              <td class="mac_ip_gateway_address_cell">10.20.0.0/22</td>
+              <td class="mac_ip_gateway_address_cell">—</td>
+              <td class="mac_ip_gateway_address_cell">10.20.0.1</td>
+              <td>Bezdrátová síť pro návštěvy</td>
+              <td>
+                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              </td>
+            </tr>
+            <tr>
+              <td>Laboratoř ÚTKO</td>
+              <td>130</td>
+              <td class="mac_ip_gateway_address_cell">147.229.60.0/24</td>
+              <td class="mac_ip_gateway_address_cell">2001:67c:1220:60::/64</td>
+              <td class="mac_ip_gateway_address_cell">147.229.60.1</td>
+              <td>Laboratorní pracoviště ÚTKO</td>
+              <td>
+                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              </td>
+            </tr>
+            <tr>
+              <td>Laboratoř radioelektroniky</td>
+              <td>131</td>
+              <td class="mac_ip_gateway_address_cell">147.229.54.0/25</td>
+              <td class="mac_ip_gateway_address_cell">—</td>
+              <td class="mac_ip_gateway_address_cell">147.229.54.1</td>
+              <td>Měřicí pracoviště</td>
+              <td>
+                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              </td>
+            </tr>
+            <tr>
+              <td>Biomedicínská data</td>
+              <td>140</td>
+              <td class="mac_ip_gateway_address_cell">147.229.55.0/26</td>
+              <td class="mac_ip_gateway_address_cell">2001:67c:1220:55::/64</td>
+              <td class="mac_ip_gateway_address_cell">147.229.55.1</td>
+              <td>Servery s naměřenými daty</td>
+              <td>
+                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              </td>
+            </tr>
+            <tr>
+              <td>Tiskárny</td>
+              <td>150</td>
+              <td class="mac_ip_gateway_address_cell">147.229.56.0/26</td>
+              <td class="mac_ip_gateway_address_cell">—</td>
+              <td class="mac_ip_gateway_address_cell">147.229.56.1</td>
+              <td>Síťové tiskárny</td>
+              <td>
+                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              </td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </main>
 

@@ -6,6 +6,13 @@ body {
 }
 
 main {
+  /* main je vysoký jako okno obrazovky bez hlavičky (80px) */
+  box-sizing: border-box;
+  height: calc(100vh - 80px);
+  /* 
+  nadpis, filtry a tabulku dáme pod sebe pomocí flex */
+  display: flex;
+  flex-direction: column;
   padding-top: 30px;
   padding-bottom: 30px;
   padding-left: 40px;
@@ -52,7 +59,7 @@ main h1 {
 }
 
 /* buttony pro přidání položky a hledat jsou občas zbytečně velké,
-velikost nebude fixni ale meni se podle obsahu */
+velikost nebude fixni ale mění se podle obsahu */
 
 .actions button {
   cursor: pointer;
@@ -84,17 +91,17 @@ velikost nebude fixni ale meni se podle obsahu */
   opacity: 0.8;
 }
 
-/* layout pro tabulku */
+/* layout pro tabulky */
 
 .table_card {
   background-color: white;
   border-radius: 15px;
-  /* jelikož je tabulka v divu table_card, který má 
-  border-radius, tabulka by přesahovala ven a nebyly 
-  by oblé okraje. Pomocí overflow: hidden se přesahující 
-  části skryjí a okraje zůstanou oblé */
-  overflow: hidden; 
   box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.08);
+  /* overflow: auto; --- jelikož je tabulka v divu table_card, 
+    který má border-radius, tabulka by přesahovala ven a nebyly 
+    by oblé okraje. Pomocí overflow: hidden se přesahující 
+    části skryjí a okraje zůstanou oblé */
+  overflow: auto;
 }
 
 table {
@@ -123,14 +130,32 @@ table td {
   color: #6b7280;
 }
 
-.sap_ip_mac_addresses {
+.sap_cell {
+  font-family: Consolas, "Courier New", monospace;
+}
+
+.mac_ip_gateway_address_cell {
   font-family: Consolas, "Courier New", monospace;
   color: #690e1c;
   line-height: 1.4;
 }
 
-table img {
-  width: 10px;
+table button {
+  width: 32px;
+  height: 32px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e5e7eb;
+  border-radius: 8px;
+  background-color: white;
+  cursor: pointer;
 }
 
+table button:hover {
+  background-color: #f3f4f6;
+}
 
+table img {
+  height: 16px;
+  vertical-align: middle;
+}
