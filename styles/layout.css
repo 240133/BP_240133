@@ -106,6 +106,7 @@ velikost nebude fixni ale mění se podle obsahu */
     části skryjí a okraje zůstanou oblé. Navíc v případě, že
     se obsah tabulky nevejde, objeví se posuvníky */
   overflow: auto;
+  scrollbar-width: thin;
 }
 
 table {
@@ -127,6 +128,32 @@ table td {
   border-bottom-style: solid;
   border-bottom-color: #e5e7eb;
   padding: 12px;
+}
+
+.table_title_with_image {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  padding-top: 18px;
+  padding-bottom: 18px;
+  padding-right: 16px;
+  padding-left: 16px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.table_title_with_image img {
+  height: 20px;
+}
+
+.table_title_with_button {
+
+}
+
+.number_cell {
+  width: 20px;
+  font-size: 13px;
+  color: #9ca3af;
 }
 
 .gray_smaller_cell {
@@ -164,8 +191,7 @@ table img {
   vertical-align: middle;
 }
 
-/* barevné štítky, např. stav domény (aktivní, brzy vyprší, vypršelo).
-   společný tvar mají všechny tři, liší se jen barvou */
+/* barevné štítky */
 .green_tag,
 .yellow_tag,
 .red_tag {
@@ -192,3 +218,21 @@ table img {
   background-color: #fee2e2;
   color: #b91c1c;
 }
+
+/* způsob jak realizovat dvě tabulky vedle sebe ve stejném poměru */
+
+.two_tables_side_by_side {
+  display: flex;
+  column-gap: 20px;
+  /* min-height: 0; --- 
+  dovolí flexbox prvku se zmenšit pod velikost sveho obsahu */
+  min-height: 0;
+}
+
+/* flex: 1; --- 
+každá table_card bude mít flex: 1; tudíž budou všechny 
+table_card poměrově stejně velké */
+.two_tables_side_by_side .table_card {
+  flex: 1;
+}
+
