@@ -9,8 +9,8 @@ main {
   /* main je vysoký jako okno obrazovky bez hlavičky (80px) */
   box-sizing: border-box;
   height: calc(100vh - 80px);
-  /* 
-  nadpis, filtry a tabulku dáme pod sebe pomocí flex. 
+  /*
+  nadpis, filtry a tabulku dáme pod sebe pomocí flex.
   použitím flex dosáhneme toho, že v případě, že se tabulka nevejde
   do okna prohlížeče, tak se její velikost zmenší a nepřeteče mimo main
   */
@@ -20,6 +20,13 @@ main {
   padding-bottom: 30px;
   padding-left: 40px;
   padding-right: 40px;
+}
+
+/* overflow: auto; --- obsah, který se nemá zmenšovat do výšky okna
+(formulář, detail zařízení), se posouvá uvnitř scroll_area,
+nadpis a tlačítka nad ním zůstávají na místě */
+.scroll_area {
+  overflow: auto;
 }
 
 main h1 {
@@ -38,72 +45,14 @@ main h1 {
 
 
 
-/* nastaveni pro vsechny prvky v actions radku */
+/* vzhled všech prvků v actions řádku, velikost se mění podle obsahu */
 
 .actions input,
 .actions select,
-.actions button {
-  margin-right: 6px;
-  margin-bottom: 10px;
-  padding-top: 10px;
-  padding-bottom: 10px;
-  padding-left: 10px;
-  padding-right: 10px;
-  border-width: 1px;
-  border-style: solid;
-  border-color: #d1d5db;
-  border-radius: 10px;
-  font-size: 14px;
-  background-color: white;
-}
-
-/* fixni velikost input a select */
-
-.actions input,
-.actions select {
-  box-sizing: border-box;
-  width: 160px;
-}
-
-/* buttony pro přidání položky a hledat jsou občas zbytečně velké,
-velikost nebude fixni ale mění se podle obsahu */
-
-.actions button {
-  cursor: pointer;
-  padding-left: 16px;
-  padding-right: 16px;
-}
-
-.actions .add_button {
-  background-color: #c24638;
-  border-color: #c24638;
-  color: white;
-  transition: 0.10s;
-  cursor: pointer;
-}
-
-.actions .add_button:hover {
-  opacity: 0.8;
-}
-
-.actions .search_button {
-  background-color: white;
-  border-color: #c24638;
-  color: #c24638;
-  cursor: pointer;
-  transition: 0.10s;
-}
-
-.actions .search_button:hover {
-  opacity: 0.8;
-}
-
-/* přidání další položky, a href bude vypadat jako zbytek tlačítek 
-pravidla jsou stejná jako pro buttony, akorát a href nastavíme 
-display: inline-block; a text-decoration: none; */
-
-
-.actions .add_link {
+.actions .add_button,
+.actions .save_button,
+.actions .search_button,
+.actions .cancel_button {
   display: inline-block;
   text-decoration: none;
   margin-right: 6px;
@@ -116,15 +65,53 @@ display: inline-block; a text-decoration: none; */
   border-style: solid;
   border-radius: 10px;
   font-size: 14px;
+}
+
+/* input a select */
+
+.actions input,
+.actions select {
+  padding-left: 10px;
+  padding-right: 10px;
+  border-color: #d1d5db;
+  background-color: white;
+}
+
+/* tlačítka */
+
+.actions .add_button,
+.actions .save_button,
+.actions .search_button,
+.actions .cancel_button {
+  cursor: pointer;
+  transition: 0.10s;
+}
+
+.actions .add_button:hover,
+.actions .save_button:hover,
+.actions .search_button:hover,
+.actions .cancel_button:hover {
+  opacity: 0.8;
+}
+
+/* jen barvy */
+.actions .add_button,
+.actions .save_button {
   background-color: #c24638;
   border-color: #c24638;
   color: white;
-  transition: 0.10s;
-  cursor: pointer;
 }
 
-.actions .add_link:hover {
-  opacity: 0.8;
+.actions .search_button {
+  background-color: white;
+  border-color: #c24638;
+  color: #c24638;
+}
+
+.actions .cancel_button {
+  background-color: white;
+  border-color: #d1d5db;
+  color: #374151;
 }
 
 
@@ -137,9 +124,9 @@ display: inline-block; a text-decoration: none; */
   background-color: white;
   border-radius: 15px;
   box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.08);
-  /* overflow: auto; --- jelikož je tabulka v divu table_card, 
-    který má border-radius, tabulka by přesahovala ven a nebyly 
-    by oblé okraje. Pomocí overflow: auto se přesahující 
+  /* overflow: auto; --- jelikož je tabulka v divu table_card,
+    který má border-radius, tabulka by přesahovala ven a nebyly
+    by oblé okraje. Pomocí overflow: auto se přesahující
     části skryjí a okraje zůstanou oblé. Navíc v případě, že
     se obsah tabulky nevejde, objeví se posuvníky */
   overflow: auto;
@@ -188,12 +175,13 @@ table td {
   line-height: 1.4;
 }
 
-/* buňka s tlačítky upravit a smazat: tlačítka u pravého okraje */
+/* buňky s tlačítky upravit a smazat */
 .buttons_cell {
   text-align: right;
 }
 
-table button {
+table button,
+table .edit_link {
   width: 32px;
   height: 32px;
   border-width: 1px;
@@ -204,8 +192,18 @@ table button {
   cursor: pointer;
 }
 
-table button:hover {
+table button:hover,
+table .edit_link:hover {
   background-color: #f3f4f6;
+}
+
+/* odkaz na detail zařízení vypadá stejně jako tlačítko v tabulce */
+table .edit_link {
+  display: inline-block;
+  box-sizing: border-box;
+  text-align: center;
+  line-height: 30px;
+  vertical-align: middle;
 }
 
 table img {
@@ -254,20 +252,20 @@ table img {
 .more_tables_side_by_side {
   display: flex;
   column-gap: 20px;
-  /* min-height: 0; --- 
+  /* min-height: 0; ---
   dovolí flexbox prvku se zmenšit pod velikost sveho obsahu */
   min-height: 0;
 }
 
-/* flex: 1; --- 
-každá table_card bude mít flex: 1; tudíž budou všechny 
+/* flex: 1; ---
+každá table_card bude mít flex: 1; tudíž budou všechny
 table_card poměrově stejně velké */
 .more_tables_side_by_side .table_card {
   flex: 1;
 }
 
-/* flex: 1; --- 
-každá form_card bude mít flex: 1; tudíž budou všechny 
+/* flex: 1; ---
+každá form_card bude mít flex: 1; tudíž budou všechny
 form_card poměrově stejně velké */
 .more_tables_side_by_side .form_card {
   flex: 1;
@@ -280,6 +278,9 @@ form_card poměrově stejně velké */
 /* společné vlastnosti pro všechny popover okna */
 
 .popover_window {
+  /* max-height --- vysoké okno se posouvá uvnitř a nevyleze z obrazovky */
+  width: 440px;
+  max-height: 85vh;
   border: none;
   border-radius: 15px;
   padding: 24px;
@@ -290,33 +291,40 @@ form_card poměrově stejně velké */
   background-color: rgba(0, 0, 0, 0.4);
 }
 
-.popover_buttons {
-  display: flex;
-  justify-content: flex-end;
-  column-gap: 10px;
-  margin-top: 20px;
+.popover_window_title {
+  font-size: 17px;
+  font-weight: bold;
 }
 
-.popover_buttons button {
-  padding-top: 8px;
-  padding-bottom: 8px;
-  padding-left: 16px;
-  padding-right: 16px;
+.popover_window_name {
+  margin-top: 4px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.popover_window_input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
   border-width: 1px;
   border-style: solid;
+  border-color: #d1d5db;
   border-radius: 10px;
   font-size: 14px;
-  cursor: pointer;
 }
 
-.popover_cancel_button {
-  background-color: white;
-  border-color: #d1d5db;
+/* popisek nad políčkem v popover okně */
+.popover_window_label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 5px;
+  font-size: 13px;
+  font-weight: bold;
   color: #374151;
 }
 
-.popover_save_button {
-  background-color: #c24638;
-  border-color: #c24638;
-  color: white;
+.popover_window .actions {
+  margin-top: 20px;
+  text-align: center;
 }

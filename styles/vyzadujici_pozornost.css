@@ -16,28 +16,7 @@
   height: 20px;
 }
 
-/* vlastnosti popover okna specifická pro vyzadujici_pozornost.html */
-
-.popover_window_title {
-  font-size: 17px;
-  font-weight: bold;
+/* okno pro změnu data je užší, aby políčko s datem nebylo zbytečně velké */
+.popover_window {
+  width: 280px;
 }
-
-.popover_window_name {
-  margin-top: 4px;
-  margin-bottom: 16px;
-  font-size: 14px;
-  color: #6b7280;
-}
-
-.popover_window_input {
-  box-sizing: border-box;
-  width: 100%;
-  padding: 10px;
-  border-width: 1px;
-  border-style: solid;
-  border-color: #d1d5db;
-  border-radius: 10px;
-  font-size: 14px;
-}
-

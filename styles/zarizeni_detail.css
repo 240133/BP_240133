@@ -1,0 +1,65 @@
+/* vlastnosti specifické pro zarizeni_detail.html */
+
+/* nadpis karty a tlačítko Upravit vedle sebe */
+.form_card_title_row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.form_card_title_row .form_card_title {
+  margin-bottom: 0;
+}
+
+/* nadpis karty s tabulkou (síťové adaptéry, disky, RAID pole) */
+.table_title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  padding-left: 24px;
+  padding-right: 24px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* malé bílé tlačítko Upravit v nadpisu karty */
+.edit_card_button {
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #d1d5db;
+  border-radius: 10px;
+  background-color: white;
+  font-size: 13px;
+  font-weight: normal;
+  color: #374151;
+  cursor: pointer;
+  transition: 0.10s;
+}
+
+.edit_card_button:hover {
+  opacity: 0.8;
+}
+
+/* řádek s údajem: popisek vlevo, hodnota vpravo */
+.detail_card_row {
+  display: flex;
+  padding-top: 9px;
+  padding-bottom: 9px;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #f0f1f3;
+  font-size: 14px;
+}
+
+.detail_card_row span {
+  width: 170px;
+  flex-shrink: 0;
+  color: #6b7280;
+}

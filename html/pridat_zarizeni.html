@@ -4,13 +4,13 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zařízení | Evidence zařízení, sítí a DNS domén</title>
+    <title>Přidat zařízení | Evidence zařízení, sítí a DNS domén</title>
     <style></style>
     <link rel="stylesheet" href="../styles/general.css">
     <link rel="stylesheet" href="../styles/header.css">
     <link rel="stylesheet" href="../styles/sidebar.css">
     <link rel="stylesheet" href="../styles/layout.css">
-    <link rel="stylesheet" href="../styles/pridat_zarizeni.css">
+    <link rel="stylesheet" href="../styles/formular.css">
   </head>
 
   <body>
@@ -86,25 +86,239 @@
     <main>
 
       <h1>Přidat zařízení</h1>
-      <div class="more_tables_side_by_side">
-      
-        <div class="form_card">
-          <div class="table_title">
-            <span>Domény s blížícím se koncem předplatného</span>
-          </div>
-          <table>
+      <div class="actions">
+        <a href="zarizeni.html" class="cancel_button">Zrušit</a>
+        <a href="zarizeni.html" class="save_button">Uložit</a>
+      </div>
 
-          </table>
-        </div>
-      
-        <div class="form_card">
-          <div class="table_title">
-            <span>Zařízení s končící zárukou</span>
-          </div>
-          <table>
+      <div class="scroll_area">
 
-          </table>
+        <div class="more_tables_side_by_side">
+
+          <div class="form_card">
+            <p class="form_card_title">Základní údaje</p>
+
+            <div class="form_card_row">
+              <span>Název</span>
+              <input type="text" placeholder="např. pocitac1">
+            </div>
+
+            <div class="form_card_row">
+              <span>Druh zařízení</span>
+              <select>
+                <option>Vyberte druh zařízení</option>
+                <option>Server</option>
+                <option>Switch</option>
+                <option>Router</option>
+                <option>Access point</option>
+                <option>Extender</option>
+                <option>Stolní počítač</option>
+                <option>Notebook</option>
+                <option>Tiskárna</option>
+              </select>
+            </div>
+
+            <div class="form_card_row">
+              <span>Výrobce</span>
+              <input type="text" placeholder="např. Dell">
+            </div>
+
+            <div class="form_card_row">
+              <span>Model</span>
+              <input type="text" placeholder="např. OptiPlex 7010">
+            </div>
+
+            <div class="form_card_row">
+              <span>SAP označení</span>
+              <input type="text" placeholder="např. 123456">
+            </div>
+
+            <div class="form_card_row">
+              <span>Využití zařízení</span>
+              <input type="text" placeholder="např. výuka">
+            </div>
+
+            <div class="form_card_row">
+              <span>Datum pořízení</span>
+              <input type="date">
+            </div>
+
+            <div class="form_card_row">
+              <span>Konec záruky</span>
+              <input type="date">
+            </div>
+          </div>
+
+          <div class="form_card">
+            <p class="form_card_title">Umístění, síť a odpovědnost</p>
+
+            <div class="form_card_row">
+              <span>Budova</span>
+              <select>
+                <option>Vyberte budovu</option>
+                <option>T12</option>
+                <option>SE1</option>
+                <option>SC</option>
+              </select>
+            </div>
+
+            <div class="form_card_row">
+              <span>Místnost</span>
+              <input type="text" placeholder="např. SE1.101">
+            </div>
+
+            <div class="form_card_row">
+              <span>IPv4 adresa</span>
+              <input type="text" placeholder="např. 192.168.1.10">
+            </div>
+
+            <div class="form_card_row">
+              <span>IPv6 adresa</span>
+              <input type="text" placeholder="např. 2001:db8::10">
+            </div>
+
+            <div class="form_card_row">
+              <span>MAC adresa</span>
+              <input type="text" placeholder="např. 00:11:22:33:44:55">
+            </div>
+
+            <div class="form_card_row">
+              <span>Ústav</span>
+              <select>
+                <option>Vyberte ústav</option>
+                <option>Ústav automatizace a měřicí techniky</option>
+                <option>Ústav telekomunikací</option>
+                <option>Ústav elektroenergetiky</option>
+              </select>
+            </div>
+
+            <div class="form_card_row">
+              <span>Zodpovědná osoba</span>
+              <select>
+                <option>Vyberte osobu</option>
+                <option>Honza Petr</option>
+                <option>Petr Svoboda</option>
+                <option>Eva Dvořáková</option>
+              </select>
+            </div>
+          </div>
         </div>
+
+        <h2 class="form_section_title">
+          <img src="../icons/procesor.svg" alt="">
+          Hardwarové komponenty
+        </h2>
+        <p class="form_section_hint">Vyplňte jen u serverů, stolních počítačů a notebooků.</p>
+
+        <div class="more_tables_side_by_side">
+
+          <div class="form_card">
+            <p class="form_card_title">Komponenty</p>
+
+            <div class="form_card_row">
+              <span>Procesor</span>
+              <input type="text" placeholder="např. Intel Core i5">
+            </div>
+
+            <div class="form_card_row">
+              <span>Operační paměť</span>
+              <input type="text" placeholder="např. 16 GB">
+            </div>
+
+            <div class="form_card_row">
+              <span>Základní deska</span>
+              <input type="text" placeholder="např. Dell">
+            </div>
+
+            <div class="form_card_row">
+              <span>Napájecí zdroj</span>
+              <input type="text" placeholder="např. Dell 300 W">
+            </div>
+          </div>
+
+          <div class="form_card">
+            <p class="form_card_title">Síťové adaptéry</p>
+
+            <div class="form_repeat_row">
+              <input type="text" placeholder="např. Intel 1 GbE">
+              <button type="button">
+                <img src="../icons/smazat.svg" alt="Odebrat">
+              </button>
+            </div>
+
+            <button type="button" class="add_row_button">+ Přidat síťový adaptér</button>
+          </div>
+        </div>
+
+        <h2 class="form_section_title">
+          <img src="../icons/disk.svg" alt="">
+          Disky a RAID pole
+        </h2>
+        <p class="form_section_hint">Disk může být v zařízení i bez RAID pole.</p>
+
+        <div class="more_tables_side_by_side">
+
+          <div class="form_card">
+            <p class="form_card_title">Disky</p>
+
+            <div class="form_repeat_row">
+              <input type="text" placeholder="např. Samsung 500 GB">
+              <select>
+                <option>Bez RAID pole</option>
+                <option>RAID 1 – systém</option>
+                <option>RAID 5 – data</option>
+              </select>
+              <button type="button">
+                <img src="../icons/smazat.svg" alt="Odebrat">
+              </button>
+            </div>
+
+            <button type="button" class="add_row_button">+ Přidat disk</button>
+          </div>
+
+          <div class="form_card">
+            <p class="form_card_title">RAID pole</p>
+
+            <div class="form_card_row">
+              <span>Název</span>
+              <input type="text" placeholder="např. RAID 5 – data">
+            </div>
+
+            <div class="form_card_row">
+              <span>Typ</span>
+              <select>
+                <option>Vyberte typ</option>
+                <option>Hardwarový</option>
+                <option>Softwarový</option>
+              </select>
+            </div>
+
+            <div class="form_card_row">
+              <span>Úroveň</span>
+              <select>
+                <option>Vyberte úroveň</option>
+                <option>RAID 0</option>
+                <option>RAID 1</option>
+                <option>RAID 5</option>
+                <option>RAID 6</option>
+                <option>RAID 10</option>
+              </select>
+            </div>
+
+            <div class="form_card_row">
+              <span>Počet disků</span>
+              <input type="number" placeholder="např. 2">
+            </div>
+
+            <div class="form_card_row">
+              <span>Kapacita (GB)</span>
+              <input type="number" placeholder="např. 500">
+            </div>
+
+            <button type="button" class="add_row_button">+ Přidat RAID pole</button>
+          </div>
+        </div>
+
       </div>
 
     </main>

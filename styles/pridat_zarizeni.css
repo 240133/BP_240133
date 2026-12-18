@@ -1,18 +1,79 @@
-/* vlastnosti tabulek specifické pro pridat_zarizeni.html */
+/* vlastnosti specifické pro pridat_zarizeni.html */
 
-.form_card {
-  padding: 24px;
-  background-color: white;
-  border-radius: 15px;
-  box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.08);
-  
-}
-
-.table_title {
+/* nadpis sekce s ikonou, např. Hardwarové komponenty */
+.form_section_title {
   display: flex;
   align-items: center;
-  font-size: 18px;
-  font-weight: bold;
+  column-gap: 10px;
+  margin-top: 10px;
+  margin-bottom: 6px;
+  font-size: 20px;
 }
 
+.form_section_title img {
+  height: 22px;
+}
 
+.form_section_hint {
+  margin-bottom: 16px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* opakovaný řádek (síťový adaptér, disk): políčko, případně výběr
+a tlačítko pro odebrání vedle sebe */
+.form_repeat_row {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.form_repeat_row input {
+  flex: 1;
+  min-width: 0;
+}
+
+.form_repeat_row select {
+  width: 170px;
+  min-width: 0;
+}
+
+/* tlačítko pro odebrání řádku, stejné jako v tabulkách */
+.form_repeat_row button {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e5e7eb;
+  border-radius: 8px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.form_repeat_row button:hover {
+  background-color: #f3f4f6;
+}
+
+.form_repeat_row img {
+  height: 16px;
+  vertical-align: middle;
+}
+
+/* tlačítko pro přidání dalšího řádku */
+.add_row_button {
+  margin-top: 8px;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  font-size: 14px;
+  font-weight: bold;
+  color: #c24638;
+  cursor: pointer;
+}
+
+.add_row_button:hover {
+  opacity: 0.8;
+}

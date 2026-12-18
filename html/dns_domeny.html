@@ -86,7 +86,7 @@
       <h1>DNS domény</h1>
 
       <div class="actions">
-        <button class="add_button">Přidat doménu</button>
+        <button class="add_button" popovertarget="pridat_domenu">Přidat doménu</button>
         <form class="filters">
           <input type="text" placeholder="Hledat">
 
@@ -134,57 +134,57 @@
           <tbody>
             <tr>
               <td class="number_cell">1</td>
-              <td>uamt.feec.vutbr.cz</td>
+              <td>priklad.cz</td>
               <td>CESNET</td>
-              <td>Jan Novák</td>
-              <td>Petr Svoboda</td>
+              <td>Honza Petr</td>
+              <td>Honza Petr</td>
               <td>Ústav automatizace a měřicí techniky</td>
-              <td>15. 9. 2027</td>
-              <td><span class="green_tag">Aktivní</span></td>
+              <td>1. 1. 2027</td>
+              <td><span class="yellow_tag">Za 14 dní</span></td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_domenu_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
             <tr>
               <td class="number_cell">2</td>
-              <td>robotika-fekt.cz</td>
-              <td>WEDOS Internet</td>
-              <td>Jan Novák</td>
-              <td>Petr Svoboda</td>
+              <td>priklad.cz</td>
+              <td>CESNET</td>
+              <td>Honza Petr</td>
+              <td>Honza Petr</td>
               <td>Ústav automatizace a měřicí techniky</td>
-              <td>28. 12. 2026</td>
-              <td><span class="yellow_tag">Za 15 dní</span></td>
+              <td>1. 12. 2026</td>
+              <td><span class="red_tag">Vypršelo</span></td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_domenu_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
             <tr>
               <td class="number_cell">3</td>
-              <td>mereni-lab.cz</td>
-              <td>Active 24</td>
-              <td>Eva Dvořáková</td>
-              <td>—</td>
-              <td>Ústav elektroenergetiky</td>
-              <td>9. 1. 2027</td>
-              <td><span class="yellow_tag">Za 27 dní</span></td>
+              <td>priklad.cz</td>
+              <td>CESNET</td>
+              <td>Honza Petr</td>
+              <td>Honza Petr</td>
+              <td>Ústav automatizace a měřicí techniky</td>
+              <td>1. 1. 2028</td>
+              <td><span class="green_tag">Aktivní</span></td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_domenu_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
             <tr>
               <td class="number_cell">4</td>
-              <td>konference-uamt.cz</td>
-              <td>WEDOS Internet</td>
-              <td>Jan Novák</td>
-              <td>Jan Novák</td>
+              <td>priklad.cz</td>
+              <td>CESNET</td>
+              <td>Honza Petr</td>
+              <td>Honza Petr</td>
               <td>Ústav automatizace a měřicí techniky</td>
-              <td>10. 12. 2026</td>
-              <td><span class="red_tag">Vypršelo</span></td>
+              <td>1. 1. 2027</td>
+              <td><span class="yellow_tag">Za 14 dní</span></td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_domenu_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
@@ -356,6 +356,95 @@
           </tbody>
         </table>
       </div>
+
+      <!-- okno pro přidání domény -->
+      <div popover id="pridat_domenu" class="popover_window">
+        <form method="get">
+          <p class="popover_window_title">Přidat doménu</p>
+          <label class="popover_window_label">Název</label>
+          <input class="popover_window_input" type="text" name="nazev" placeholder="např. priklad.cz">
+          <label class="popover_window_label">Registrátor</label>
+          <select class="popover_window_input" name="registrator">
+            <option>Vyberte registrátora</option>
+            <option>CESNET</option>
+            <option>WEDOS Internet</option>
+            <option>Active 24</option>
+          </select>
+          <label class="popover_window_label">Administrativní kontakt</label>
+          <select class="popover_window_input" name="admin_kontakt">
+            <option>Vyberte osobu</option>
+            <option>Honza Petr</option>
+            <option>Petr Svoboda</option>
+            <option>Eva Dvořáková</option>
+          </select>
+          <label class="popover_window_label">Technický kontakt</label>
+          <select class="popover_window_input" name="tech_kontakt">
+            <option>Vyberte osobu</option>
+            <option>Honza Petr</option>
+            <option>Petr Svoboda</option>
+            <option>Eva Dvořáková</option>
+          </select>
+          <label class="popover_window_label">Ústav</label>
+          <select class="popover_window_input" name="ustav">
+            <option>Vyberte ústav</option>
+            <option>Ústav automatizace a měřicí techniky</option>
+            <option>Ústav telekomunikací</option>
+            <option>Ústav elektroenergetiky</option>
+          </select>
+          <label class="popover_window_label">Konec předplatného</label>
+          <input class="popover_window_input" type="date" name="konec_predplatneho">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="pridat_domenu">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- okno pro úpravu domény -->
+      <div popover id="upravit_domenu_1" class="popover_window">
+        <form method="get">
+          <p class="popover_window_title">Upravit doménu</p>
+          <p class="popover_window_name">priklad.cz</p>
+          <label class="popover_window_label">Název</label>
+          <input class="popover_window_input" type="text" name="nazev" value="priklad.cz">
+          <label class="popover_window_label">Registrátor</label>
+          <select class="popover_window_input" name="registrator">
+            <option>Vyberte registrátora</option>
+            <option selected>CESNET</option>
+            <option>WEDOS Internet</option>
+            <option>Active 24</option>
+          </select>
+          <label class="popover_window_label">Administrativní kontakt</label>
+          <select class="popover_window_input" name="admin_kontakt">
+            <option>Vyberte osobu</option>
+            <option selected>Honza Petr</option>
+            <option>Petr Svoboda</option>
+            <option>Eva Dvořáková</option>
+          </select>
+          <label class="popover_window_label">Technický kontakt</label>
+          <select class="popover_window_input" name="tech_kontakt">
+            <option>Vyberte osobu</option>
+            <option selected>Honza Petr</option>
+            <option>Petr Svoboda</option>
+            <option>Eva Dvořáková</option>
+          </select>
+          <label class="popover_window_label">Ústav</label>
+          <select class="popover_window_input" name="ustav">
+            <option>Vyberte ústav</option>
+            <option selected>Ústav automatizace a měřicí techniky</option>
+            <option>Ústav telekomunikací</option>
+            <option>Ústav elektroenergetiky</option>
+          </select>
+          <label class="popover_window_label">Konec předplatného</label>
+          <input class="popover_window_input" type="date" name="konec_predplatneho" value="2027-01-01">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="upravit_domenu_1">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+
     </main>
 
   </body>

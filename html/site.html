@@ -86,7 +86,7 @@
       <h1>Sítě</h1>
 
       <div class="actions">
-        <button class="add_button">Přidat síť</button>
+        <button class="add_button" popovertarget="pridat_sit">Přidat síť</button>
         <form class="filters">
           <input type="text" placeholder="Hledat">
 
@@ -112,53 +112,53 @@
           <tbody>
             <tr>
               <td class="number_cell">1</td>
-              <td>Učebny – studenti</td>
-              <td>110</td>
-              <td class="red_consolas_cell">147.229.52.0/24</td>
-              <td class="red_consolas_cell">2001:67c:1220:52::/64</td>
-              <td class="red_consolas_cell">147.229.52.1</td>
-              <td>Počítače studentů v učebnách</td>
+              <td>Učebna</td>
+              <td>10</td>
+              <td class="red_consolas_cell">192.168.1.0/24</td>
+              <td class="red_consolas_cell">2001:db8:1::/64</td>
+              <td class="red_consolas_cell">192.168.1.1</td>
+              <td>Počítače v učebně</td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_sit_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
             <tr>
               <td class="number_cell">2</td>
-              <td>Učebny – vyučující</td>
-              <td>111</td>
-              <td class="red_consolas_cell">147.229.53.0/26</td>
-              <td class="red_consolas_cell">2001:67c:1220:53::/64</td>
-              <td class="red_consolas_cell">147.229.53.1</td>
-              <td>Počítače vyučujících</td>
+              <td>Učebna</td>
+              <td>10</td>
+              <td class="red_consolas_cell">192.168.1.0/24</td>
+              <td class="red_consolas_cell">2001:db8:1::/64</td>
+              <td class="red_consolas_cell">192.168.1.1</td>
+              <td>Počítače v učebně</td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_sit_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
             <tr>
               <td class="number_cell">3</td>
-              <td>Servery ÚAMT</td>
-              <td>120</td>
-              <td class="red_consolas_cell">147.229.50.0/25</td>
-              <td class="red_consolas_cell">2001:67c:1220:50::/64</td>
-              <td class="red_consolas_cell">147.229.50.1</td>
-              <td>Serverovna SE1.102</td>
+              <td>Učebna</td>
+              <td>10</td>
+              <td class="red_consolas_cell">192.168.1.0/24</td>
+              <td class="red_consolas_cell">2001:db8:1::/64</td>
+              <td class="red_consolas_cell">192.168.1.1</td>
+              <td>Počítače v učebně</td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_sit_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
             <tr>
               <td class="number_cell">4</td>
-              <td>Správa sítě</td>
+              <td>Učebna</td>
               <td>10</td>
-              <td class="red_consolas_cell">10.10.0.0/24</td>
-              <td class="red_consolas_cell">—</td>
-              <td class="red_consolas_cell">10.10.0.1</td>
-              <td>Správa switchů a AP</td>
+              <td class="red_consolas_cell">192.168.1.0/24</td>
+              <td class="red_consolas_cell">2001:db8:1::/64</td>
+              <td class="red_consolas_cell">192.168.1.1</td>
+              <td>Počítače v učebně</td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_sit_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
@@ -315,6 +315,55 @@
           </tbody>
         </table>
       </div>
+
+      <!-- okno pro přidání sítě -->
+      <div popover id="pridat_sit" class="popover_window">
+        <form method="get">
+          <p class="popover_window_title">Přidat síť</p>
+          <label class="popover_window_label">Název</label>
+          <input class="popover_window_input" type="text" name="nazev" placeholder="např. Učebna">
+          <label class="popover_window_label">VLAN ID</label>
+          <input class="popover_window_input" type="number" name="vlan" placeholder="např. 10">
+          <label class="popover_window_label">IPv4 rozsah</label>
+          <input class="popover_window_input" type="text" name="ipv4" placeholder="např. 192.168.1.0/24">
+          <label class="popover_window_label">IPv6 rozsah</label>
+          <input class="popover_window_input" type="text" name="ipv6" placeholder="např. 2001:db8:1::/64">
+          <label class="popover_window_label">Výchozí brána</label>
+          <input class="popover_window_input" type="text" name="brana" placeholder="např. 192.168.1.1">
+          <label class="popover_window_label">Použití</label>
+          <input class="popover_window_input" type="text" name="pouziti" placeholder="např. počítače v učebně">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="pridat_sit">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- okno pro úpravu sítě -->
+      <div popover id="upravit_sit_1" class="popover_window">
+        <form method="get">
+          <p class="popover_window_title">Upravit síť</p>
+          <p class="popover_window_name">Učebna</p>
+          <label class="popover_window_label">Název</label>
+          <input class="popover_window_input" type="text" name="nazev" value="Učebna">
+          <label class="popover_window_label">VLAN ID</label>
+          <input class="popover_window_input" type="number" name="vlan" value="10">
+          <label class="popover_window_label">IPv4 rozsah</label>
+          <input class="popover_window_input" type="text" name="ipv4" value="192.168.1.0/24">
+          <label class="popover_window_label">IPv6 rozsah</label>
+          <input class="popover_window_input" type="text" name="ipv6" value="2001:db8:1::/64">
+          <label class="popover_window_label">Výchozí brána</label>
+          <input class="popover_window_input" type="text" name="brana" value="192.168.1.1">
+          <label class="popover_window_label">Použití</label>
+          <input class="popover_window_input" type="text" name="pouziti" value="Počítače v učebně">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="upravit_sit_1">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+
     </main>
 
   </body>

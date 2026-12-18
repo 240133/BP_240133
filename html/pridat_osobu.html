@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Přidat osobu | Evidence zařízení, sítí a DNS domén</title>
+    <style></style>
+    <link rel="stylesheet" href="../styles/general.css">
+    <link rel="stylesheet" href="../styles/header.css">
+    <link rel="stylesheet" href="../styles/sidebar.css">
+    <link rel="stylesheet" href="../styles/layout.css">
+    <link rel="stylesheet" href="../styles/formular.css">
+  </head>
+
+  <body>
+
+    <header>
+      <div class="left_section">
+        <img src="../pictures/vut_logo.svg" alt="Logo VUT v Brně">
+      </div>
+
+      <div class="middle_section">
+        <p>Evidence zařízení, sítí a DNS domén</p>
+      </div>
+
+      <div class="right_section">
+        <div class="current_user">
+          <p class="current_user_name">Dominik Baričák</p>
+          <p class="current_user_role">Administrátor</p>
+        </div>
+        <a class="logout_button" href="../index.html">
+          <img src="../icons/odhlasit.svg" alt="">
+          <p>Odhlásit</p>
+        </a>
+      </div>
+    </header>
+
+    <nav>
+      <span class="sidebar_description">Evidence</span>
+
+      <a class="sidebar_link" href="vyzadujici_pozornost.html">
+        <img src="../icons/vyzadujici_pozornost.svg" alt="">
+        <span class="sidebar_text">Vyžadující pozornost</span>
+        <span class="sidebar_count_warning">6</span>
+      </a>
+
+      <a class="sidebar_link" href="zarizeni.html">
+        <img src="../icons/zarizeni.svg" alt="">
+        <span class="sidebar_text">Zařízení</span>
+        <span class="sidebar_count">148</span>
+      </a>
+
+      <a class="sidebar_link" href="site.html">
+        <img src="../icons/site.svg" alt="">
+        <span class="sidebar_text">Sítě</span>
+        <span class="sidebar_count">23</span>
+      </a>
+
+      <a class="sidebar_link" href="dns_domeny.html">
+        <img src="../icons/dns_domeny.svg" alt="">
+        <span class="sidebar_text">DNS domény</span>
+        <span class="sidebar_count">37</span>
+      </a>
+
+      <a class="sidebar_link_current_page" href="osoby.html">
+        <img src="../icons/osoby.svg" alt="">
+        <span class="sidebar_text">Osoby</span>
+        <span class="sidebar_count">52</span>
+      </a>
+
+      <a class="sidebar_link" href="ustavy_budovy_druhy.html">
+        <img src="../icons/ustavy_budovy_druhy.svg" alt="">
+        <span class="sidebar_text">Ústavy, budovy,<br>druhy zařízení</span>
+      </a>
+
+      <a class="sidebar_link" href="uzivatele_role.html">
+        <img src="../icons/uzivatele.svg" alt="">
+        <span class="sidebar_text">Uživatelé a role</span>
+        <span class="sidebar_count">4</span>
+      </a>
+
+      <p class="sidebar_footer">© 2026 FEKT VUT v Brně</p>
+    </nav>
+
+    <main>
+
+      <h1>Přidat osobu</h1>
+      <div class="actions">
+        <a href="osoby.html" class="cancel_button">Zrušit</a>
+        <a href="osoby.html" class="save_button">Uložit</a>
+      </div>
+
+      <div class="more_tables_side_by_side">
+
+        <div class="form_card">
+          <p class="form_card_title">Osobní údaje</p>
+
+          <div class="form_card_row">
+            <span>Jméno</span>
+            <input type="text" placeholder="např. Jan">
+          </div>
+
+          <div class="form_card_row">
+            <span>Příjmení</span>
+            <input type="text" placeholder="např. Novák">
+          </div>
+
+          <div class="form_card_row">
+            <span>Ústav</span>
+            <select>
+              <option>Vyberte ústav</option>
+              <option>Ústav automatizace a měřicí techniky</option>
+              <option>Ústav telekomunikací</option>
+              <option>Ústav elektroenergetiky</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form_card">
+          <p class="form_card_title">Kontakt</p>
+
+          <div class="form_card_row">
+            <span>Telefon</span>
+            <input type="tel" placeholder="např. +420 541 146 000">
+          </div>
+
+          <div class="form_card_row">
+            <span>E-mail</span>
+            <input type="email" placeholder="např. novak@vut.cz">
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+  </body>
+
+</html>

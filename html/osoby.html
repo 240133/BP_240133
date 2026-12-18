@@ -86,7 +86,7 @@
       <h1>Osoby</h1>
 
       <div class="actions">
-        <button class="add_button">Přidat osobu</button>
+        <button class="add_button" popovertarget="pridat_osobu">Přidat osobu</button>
         <form class="filters">
           <input type="text" placeholder="Hledat">
 
@@ -127,57 +127,57 @@
           <tbody>
             <tr>
               <td class="number_cell">1</td>
-              <td>Jan</td>
-              <td>Novák</td>
-              <td>+420 541 146 000</td>
-              <td>novak@vut.cz</td>
+              <td>Honza</td>
+              <td>Petr</td>
+              <td>+420 123 456 789</td>
+              <td>petr@vut.cz</td>
               <td>Ústav automatizace a měřicí techniky</td>
-              <td>12</td>
-              <td>4</td>
+              <td>1</td>
+              <td>1</td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_osobu_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
             <tr>
               <td class="number_cell">2</td>
+              <td>Honza</td>
               <td>Petr</td>
-              <td>Svoboda</td>
-              <td>+420 541 146 111</td>
-              <td>svoboda@vut.cz</td>
-              <td>Ústav telekomunikací</td>
-              <td>27</td>
-              <td>3</td>
+              <td>+420 123 456 789</td>
+              <td>petr@vut.cz</td>
+              <td>Ústav automatizace a měřicí techniky</td>
+              <td>1</td>
+              <td>1</td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_osobu_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
             <tr>
               <td class="number_cell">3</td>
-              <td>Eva</td>
-              <td>Dvořáková</td>
-              <td>+420 541 146 222</td>
-              <td>dvorakova@vut.cz</td>
-              <td>Ústav elektroenergetiky</td>
-              <td>8</td>
+              <td>Honza</td>
+              <td>Petr</td>
+              <td>+420 123 456 789</td>
+              <td>petr@vut.cz</td>
+              <td>Ústav automatizace a měřicí techniky</td>
+              <td>1</td>
               <td>1</td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_osobu_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
             <tr>
               <td class="number_cell">4</td>
-              <td>Tomáš</td>
-              <td>Černý</td>
-              <td>—</td>
-              <td>cerny@vut.cz</td>
-              <td>—</td>
-              <td>0</td>
-              <td>0</td>
+              <td>Honza</td>
+              <td>Petr</td>
+              <td>+420 123 456 789</td>
+              <td>petr@vut.cz</td>
+              <td>Ústav automatizace a měřicí techniky</td>
+              <td>1</td>
+              <td>1</td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_osobu_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
@@ -349,6 +349,61 @@
           </tbody>
         </table>
       </div>
+
+      <!-- okno pro přidání osoby -->
+      <div popover id="pridat_osobu" class="popover_window">
+        <form method="get">
+          <p class="popover_window_title">Přidat osobu</p>
+          <label class="popover_window_label">Jméno</label>
+          <input class="popover_window_input" type="text" name="jmeno" placeholder="např. Honza">
+          <label class="popover_window_label">Příjmení</label>
+          <input class="popover_window_input" type="text" name="prijmeni" placeholder="např. Petr">
+          <label class="popover_window_label">Telefon</label>
+          <input class="popover_window_input" type="tel" name="telefon" placeholder="např. +420 123 456 789">
+          <label class="popover_window_label">E-mail</label>
+          <input class="popover_window_input" type="email" name="email" placeholder="např. petr@vut.cz">
+          <label class="popover_window_label">Ústav</label>
+          <select class="popover_window_input" name="ustav">
+            <option>Vyberte ústav</option>
+            <option>Ústav automatizace a měřicí techniky</option>
+            <option>Ústav telekomunikací</option>
+            <option>Ústav elektroenergetiky</option>
+          </select>
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="pridat_osobu">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- okno pro úpravu osoby -->
+      <div popover id="upravit_osobu_1" class="popover_window">
+        <form method="get">
+          <p class="popover_window_title">Upravit osobu</p>
+          <p class="popover_window_name">Honza Petr</p>
+          <label class="popover_window_label">Jméno</label>
+          <input class="popover_window_input" type="text" name="jmeno" value="Honza">
+          <label class="popover_window_label">Příjmení</label>
+          <input class="popover_window_input" type="text" name="prijmeni" value="Petr">
+          <label class="popover_window_label">Telefon</label>
+          <input class="popover_window_input" type="tel" name="telefon" value="+420 123 456 789">
+          <label class="popover_window_label">E-mail</label>
+          <input class="popover_window_input" type="email" name="email" value="petr@vut.cz">
+          <label class="popover_window_label">Ústav</label>
+          <select class="popover_window_input" name="ustav">
+            <option>Vyberte ústav</option>
+            <option selected>Ústav automatizace a měřicí techniky</option>
+            <option>Ústav telekomunikací</option>
+            <option>Ústav elektroenergetiky</option>
+          </select>
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="upravit_osobu_1">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+
     </main>
 
   </body>

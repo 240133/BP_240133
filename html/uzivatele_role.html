@@ -86,7 +86,7 @@
       <h1>Uživatelé a role</h1>
 
       <div class="actions">
-        <button class="add_button">Přidat uživatele</button>
+        <button class="add_button" popovertarget="pridat_uzivatele">Přidat uživatele</button>
         <form class="filters">
           <input type="text" placeholder="Hledat">
 
@@ -116,41 +116,41 @@
           <tbody>
             <tr>
               <td class="number_cell">1</td>
-              <td>Dominik Baričák</td>
-              <td>baricak@vut.cz</td>
+              <td>Honza Petr</td>
+              <td>petr@vut.cz</td>
               <td><span class="red_tag">Administrátor</span></td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_uzivatele_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
             <tr>
               <td class="number_cell">2</td>
-              <td>Jan Novák</td>
-              <td>novak@vut.cz</td>
+              <td>Honza Petr</td>
+              <td>petr@vut.cz</td>
               <td><span class="yellow_tag">Editor</span></td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_uzivatele_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
             <tr>
               <td class="number_cell">3</td>
-              <td>Petr Svoboda</td>
-              <td>svoboda@vut.cz</td>
-              <td><span class="yellow_tag">Editor</span></td>
+              <td>Honza Petr</td>
+              <td>petr@vut.cz</td>
+              <td><span class="green_tag">Čtenář</span></td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_uzivatele_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
             <tr>
               <td class="number_cell">4</td>
-              <td>Eva Dvořáková</td>
-              <td>dvorakova@vut.cz</td>
-              <td><span class="green_tag">Čtenář</span></td>
+              <td>Honza Petr</td>
+              <td>petr@vut.cz</td>
+              <td><span class="yellow_tag">Editor</span></td>
               <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                <button popovertarget="upravit_uzivatele_1"><img src="../icons/upravit.svg" alt="Upravit"></button>
                 <button><img src="../icons/smazat.svg" alt="Smazat"></button>
               </td>
             </tr>
@@ -262,6 +262,55 @@
           </tbody>
         </table>
       </div>
+
+      <!-- okno pro přidání uživatele -->
+      <div popover id="pridat_uzivatele" class="popover_window">
+        <form method="get">
+          <p class="popover_window_title">Přidat uživatele</p>
+          <label class="popover_window_label">Jméno</label>
+          <input class="popover_window_input" type="text" name="jmeno" placeholder="např. Honza Petr">
+          <label class="popover_window_label">E-mail</label>
+          <input class="popover_window_input" type="email" name="email" placeholder="např. petr@vut.cz">
+          <label class="popover_window_label">Role</label>
+          <select class="popover_window_input" name="role">
+            <option>Vyberte roli</option>
+            <option>Administrátor</option>
+            <option>Editor</option>
+            <option>Čtenář</option>
+          </select>
+          <label class="popover_window_label">Heslo</label>
+          <input class="popover_window_input" type="password" name="heslo">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="pridat_uzivatele">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- okno pro úpravu uživatele -->
+      <div popover id="upravit_uzivatele_1" class="popover_window">
+        <form method="get">
+          <p class="popover_window_title">Upravit uživatele</p>
+          <p class="popover_window_name">Honza Petr</p>
+          <label class="popover_window_label">Jméno</label>
+          <input class="popover_window_input" type="text" name="jmeno" value="Honza Petr">
+          <label class="popover_window_label">E-mail</label>
+          <input class="popover_window_input" type="email" name="email" value="petr@vut.cz">
+          <label class="popover_window_label">Role</label>
+          <select class="popover_window_input" name="role">
+            <option>Vyberte roli</option>
+            <option selected>Administrátor</option>
+            <option>Editor</option>
+            <option>Čtenář</option>
+          </select>
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="upravit_uzivatele_1">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+
     </main>
 
   </body>
