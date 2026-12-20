@@ -5,7 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sítě | Evidence zařízení, sítí a DNS domén</title>
-    <style></style>
     <link rel="stylesheet" href="../styles/general.css">
     <link rel="stylesheet" href="../styles/header.css">
     <link rel="stylesheet" href="../styles/sidebar.css">
@@ -41,31 +40,31 @@
       <a class="sidebar_link" href="vyzadujici_pozornost.html">
         <img src="../icons/vyzadujici_pozornost.svg" alt="">
         <span class="sidebar_text">Vyžadující pozornost</span>
-        <span class="sidebar_count_warning">6</span>
+        <span class="sidebar_item_count_warning">6</span>
       </a>
 
       <a class="sidebar_link" href="zarizeni.html">
         <img src="../icons/zarizeni.svg" alt="">
         <span class="sidebar_text">Zařízení</span>
-        <span class="sidebar_count">148</span>
+        <span class="sidebar_item_count">148</span>
       </a>
 
       <a class="sidebar_link_current_page" href="site.html">
         <img src="../icons/site.svg" alt="">
         <span class="sidebar_text">Sítě</span>
-        <span class="sidebar_count">23</span>
+        <span class="sidebar_item_count">23</span>
       </a>
 
       <a class="sidebar_link" href="dns_domeny.html">
         <img src="../icons/dns_domeny.svg" alt="">
         <span class="sidebar_text">DNS domény</span>
-        <span class="sidebar_count">37</span>
+        <span class="sidebar_item_count">37</span>
       </a>
 
       <a class="sidebar_link" href="osoby.html">
         <img src="../icons/osoby.svg" alt="">
         <span class="sidebar_text">Osoby</span>
-        <span class="sidebar_count">52</span>
+        <span class="sidebar_item_count">52</span>
       </a>
 
       <a class="sidebar_link" href="ustavy_budovy_druhy.html">
@@ -76,7 +75,7 @@
       <a class="sidebar_link" href="uzivatele_role.html">
         <img src="../icons/uzivatele.svg" alt="">
         <span class="sidebar_text">Uživatelé a role</span>
-        <span class="sidebar_count">4</span>
+        <span class="sidebar_item_count">4</span>
       </a>
 
       <p class="sidebar_footer">© 2026 FEKT VUT v Brně</p>
@@ -86,10 +85,9 @@
       <h1>Sítě</h1>
 
       <div class="actions">
-        <button class="add_button">Přidat síť</button>
-        <form class="filters">
+        <a href="pridat_sit.html" class="add_button">Přidat síť</a>
+        <form class="inline_form">
           <input type="text" placeholder="Hledat">
-
           <button class="search_button">Hledat</button>
         </form>
       </div>
@@ -114,52 +112,60 @@
               <td class="number_cell">1</td>
               <td>Učebny – studenti</td>
               <td>110</td>
-              <td class="red_consolas_cell">147.229.52.0/24</td>
-              <td class="red_consolas_cell">2001:67c:1220:52::/64</td>
-              <td class="red_consolas_cell">147.229.52.1</td>
+              <td class="red_consolas_cell">83.164.42.0/24</td>
+              <td class="red_consolas_cell">2a07:5c1:3e9:12::/64</td>
+              <td class="red_consolas_cell">83.164.42.1</td>
               <td>Počítače studentů v učebnách</td>
-              <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              <td>
+                <div class="buttons_row">
+                  <a href="upravit_sit.html"><img src="../icons/upravit.svg" alt="Upravit"></a>
+                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                </div>
               </td>
             </tr>
             <tr>
               <td class="number_cell">2</td>
               <td>Učebny – vyučující</td>
               <td>111</td>
-              <td class="red_consolas_cell">147.229.53.0/26</td>
-              <td class="red_consolas_cell">2001:67c:1220:53::/64</td>
-              <td class="red_consolas_cell">147.229.53.1</td>
+              <td class="red_consolas_cell">91.207.18.0/26</td>
+              <td class="red_consolas_cell">2a07:5c1:3e9:7b::/64</td>
+              <td class="red_consolas_cell">91.207.18.1</td>
               <td>Počítače vyučujících</td>
-              <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../icons/upravit.svg" alt="Upravit"></a>
+                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                </div>
               </td>
             </tr>
             <tr>
               <td class="number_cell">3</td>
               <td>Servery ÚAMT</td>
               <td>120</td>
-              <td class="red_consolas_cell">147.229.50.0/25</td>
-              <td class="red_consolas_cell">2001:67c:1220:50::/64</td>
-              <td class="red_consolas_cell">147.229.50.1</td>
-              <td>Serverovna SE1.102</td>
-              <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              <td class="red_consolas_cell">62.129.88.0/25</td>
+              <td class="red_consolas_cell">2a07:5c1:3e9:c4::/64</td>
+              <td class="red_consolas_cell">62.129.88.1</td>
+              <td>Serverovna SE3.142</td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../icons/upravit.svg" alt="Upravit"></a>
+                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                </div>
               </td>
             </tr>
             <tr>
               <td class="number_cell">4</td>
               <td>Správa sítě</td>
               <td>10</td>
-              <td class="red_consolas_cell">10.10.0.0/24</td>
+              <td class="red_consolas_cell">10.47.3.0/24</td>
               <td class="red_consolas_cell">—</td>
-              <td class="red_consolas_cell">10.10.0.1</td>
+              <td class="red_consolas_cell">10.47.3.1</td>
               <td>Správa switchů a AP</td>
-              <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../icons/upravit.svg" alt="Upravit"></a>
+                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                </div>
               </td>
             </tr>
             <tr>

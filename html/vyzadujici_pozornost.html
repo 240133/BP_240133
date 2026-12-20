@@ -5,12 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vyžadující pozornost | Evidence zařízení, sítí a DNS domén</title>
-    <style></style>
     <link rel="stylesheet" href="../styles/general.css">
     <link rel="stylesheet" href="../styles/header.css">
     <link rel="stylesheet" href="../styles/sidebar.css">
     <link rel="stylesheet" href="../styles/layout.css">
-    <link rel="stylesheet" href="../styles/vyzadujici_pozornost.css">
+    <link rel="stylesheet" href="../styles/specific/vyzadujici_pozornost.css">
   </head>
 
   <body>
@@ -42,31 +41,31 @@
         <a class="sidebar_link_current_page" href="vyzadujici_pozornost.html">
           <img src="../icons/vyzadujici_pozornost.svg" alt="">
           <span class="sidebar_text">Vyžadující pozornost</span>
-          <span class="sidebar_count_warning">6</span>
+          <span class="sidebar_item_count_warning">6</span>
         </a>
 
         <a class="sidebar_link" href="zarizeni.html">
           <img src="../icons/zarizeni.svg" alt="">
           <span class="sidebar_text">Zařízení</span>
-          <span class="sidebar_count">148</span>
+          <span class="sidebar_item_count">148</span>
         </a>
 
         <a class="sidebar_link" href="site.html">
           <img src="../icons/site.svg" alt="">
           <span class="sidebar_text">Sítě</span>
-          <span class="sidebar_count">23</span>
+          <span class="sidebar_item_count">23</span>
         </a>
 
         <a class="sidebar_link" href="dns_domeny.html">
           <img src="../icons/dns_domeny.svg" alt="">
           <span class="sidebar_text">DNS domény</span>
-          <span class="sidebar_count">37</span>
+          <span class="sidebar_item_count">37</span>
         </a>
 
         <a class="sidebar_link" href="osoby.html">
           <img src="../icons/osoby.svg" alt="">
           <span class="sidebar_text">Osoby</span>
-          <span class="sidebar_count">52</span>
+          <span class="sidebar_item_count">52</span>
         </a>
 
         <a class="sidebar_link" href="ustavy_budovy_druhy.html">
@@ -77,7 +76,7 @@
         <a class="sidebar_link" href="uzivatele_role.html">
           <img src="../icons/uzivatele.svg" alt="">
           <span class="sidebar_text">Uživatelé a role</span>
-          <span class="sidebar_count">4</span>
+          <span class="sidebar_item_count">4</span>
         </a>
 
         <p class="sidebar_footer">© 2026 FEKT VUT v Brně</p>
@@ -87,12 +86,12 @@
 
       <h1>Vyžadující pozornost</h1>
 
-      <div class="more_tables_side_by_side">
+      <div class="cards_side_by_side">
 
           <div class="table_card">
             <div class="table_title">
-              <img src="../icons/vyzadujici_pozornost.svg" alt="">
               <span>Domény s blížícím se koncem předplatného</span>
+              <img src="../icons/vyzadujici_pozornost.svg" alt="">
             </div>
             <table>
               <thead>
@@ -108,46 +107,54 @@
               <tbody>
                 <tr>
                   <td class="number_cell">1</td>
-                  <td>konference-uamt.cz</td>
+                  <td>vut.cz</td>
                   <td>10. 12. 2026</td>
                   <td><span class="red_tag">Vypršelo</span></td>
-                  <td class="buttons_cell">
-                    <button popovertarget="domena_predplatne_1">
-                      <img src="../icons/prodlouzit.svg" alt="Změnit konec předplatného">
-                    </button>
+                  <td>
+                    <div class="buttons_row">
+                      <button popovertarget="domena_predplatne_1">
+                        <img src="../icons/prodlouzit.svg" alt="Změnit konec předplatného">
+                      </button>
+                    </div>
                   </td>
                 </tr>
                 <tr>
                   <td class="number_cell">2</td>
-                  <td>robotika-fekt.cz</td>
-                  <td>28. 12. 2026</td>
-                  <td><span class="yellow_tag">Za 15 dní</span></td>
-                  <td class="buttons_cell">
-                    <button>
-                      <img src="../icons/prodlouzit.svg" alt="Změnit konec předplatného">
-                    </button>
+                  <td>priklad1</td>
+                  <td>5. 10. 2026</td>
+                  <td><span class="red_tag">Vypršelo</span></td>
+                  <td>
+                    <div class="buttons_row">
+                      <button>
+                        <img src="../icons/prodlouzit.svg" alt="Změnit konec předplatného">
+                      </button>
+                    </div>
                   </td>
                 </tr>
                 <tr>
                   <td class="number_cell">3</td>
-                  <td>ueen-projekty.cz</td>
-                  <td>31. 12. 2026</td>
+                  <td>priklad2</td>
+                  <td>13. 1. 2027</td>
                   <td><span class="yellow_tag">Za 18 dní</span></td>
-                  <td class="buttons_cell">
-                    <button>
-                      <img src="../icons/prodlouzit.svg" alt="Změnit konec předplatného">
-                    </button>
+                  <td>
+                    <div class="buttons_row">
+                      <button>
+                        <img src="../icons/prodlouzit.svg" alt="Změnit konec předplatného">
+                      </button>
+                    </div>
                   </td>
                 </tr>
                 <tr>
                   <td class="number_cell">4</td>
-                  <td>mereni-lab.cz</td>
-                  <td>9. 1. 2027</td>
-                  <td><span class="yellow_tag">Za 27 dní</span></td>
-                  <td class="buttons_cell">
-                    <button>
-                      <img src="../icons/prodlouzit.svg" alt="Změnit konec předplatného">
-                    </button>
+                  <td>priklad3</td>
+                  <td>18. 1. 2027</td>
+                  <td><span class="yellow_tag">Za 23 dní</span></td>
+                  <td>
+                    <div class="buttons_row">
+                      <button>
+                        <img src="../icons/prodlouzit.svg" alt="Změnit konec předplatného">
+                      </button>
+                    </div>
                   </td>
                 </tr>
                 <tr>
@@ -261,8 +268,8 @@
 
           <div class="table_card">
             <div class="table_title">
-              <img src="../icons/vyzadujici_pozornost.svg" alt="">
               <span>Zařízení s končící zárukou</span>
+              <img src="../icons/vyzadujici_pozornost.svg" alt="">
             </div>
             <table>
               <thead>
@@ -278,46 +285,54 @@
               <tbody>
                 <tr>
                   <td class="number_cell">1</td>
-                  <td>tisk-SE1</td>
-                  <td>10. 5. 2025</td>
+                  <td>server1</td>
+                  <td>10. 12. 2026</td>
                   <td><span class="red_tag">Skončila</span></td>
-                  <td class="buttons_cell">
-                    <button popovertarget="zarizeni_zaruka_1">
-                      <img src="../icons/prodlouzit.svg" alt="Změnit konec záruky">
-                    </button>
+                  <td>
+                    <div class="buttons_row">
+                      <button popovertarget="zarizeni_zaruka_1">
+                        <img src="../icons/prodlouzit.svg" alt="Změnit konec záruky">
+                      </button>
+                    </div>
                   </td>
                 </tr>
                 <tr>
                   <td class="number_cell">2</td>
-                  <td>sw-T12-02</td>
-                  <td>30. 11. 2026</td>
+                  <td>NAS server</td>
+                  <td>5. 10. 2026</td>
                   <td><span class="red_tag">Skončila</span></td>
-                  <td class="buttons_cell">
-                    <button>
-                      <img src="../icons/prodlouzit.svg" alt="Změnit konec záruky">
-                    </button>
+                  <td>
+                    <div class="buttons_row">
+                      <button>
+                        <img src="../icons/prodlouzit.svg" alt="Změnit konec záruky">
+                      </button>
+                    </div>
                   </td>
                 </tr>
                 <tr>
                   <td class="number_cell">3</td>
-                  <td>srv-uamt-01</td>
-                  <td>31. 12. 2026</td>
-                  <td><span class="yellow_tag">Za 18 dní</span></td>
-                  <td class="buttons_cell">
-                    <button>
-                      <img src="../icons/prodlouzit.svg" alt="Změnit konec záruky">
-                    </button>
+                  <td>priklad1</td>
+                  <td>15. 1. 2027</td>
+                  <td><span class="yellow_tag">Za 20 dní</span></td>
+                  <td>
+                    <div class="buttons_row">
+                      <button>
+                        <img src="../icons/prodlouzit.svg" alt="Změnit konec záruky">
+                      </button>
+                    </div>
                   </td>
                 </tr>
                 <tr>
                   <td class="number_cell">4</td>
-                  <td>ap-SE1-3NP</td>
-                  <td>15. 1. 2027</td>
-                  <td><span class="yellow_tag">Za 33 dní</span></td>
-                  <td class="buttons_cell">
-                    <button>
-                      <img src="../icons/prodlouzit.svg" alt="Změnit konec záruky">
-                    </button>
+                  <td>priklad2</td>
+                  <td>20. 1. 2027</td>
+                  <td><span class="yellow_tag">Za 25 dní</span></td>
+                  <td>
+                    <div class="buttons_row">
+                      <button>
+                        <img src="../icons/prodlouzit.svg" alt="Změnit konec záruky">
+                      </button>
+                    </div>
                   </td>
                 </tr>
                 <tr>
@@ -431,27 +446,27 @@
       </div>
 
       <!-- okno pro změnu konce předplatného -->
-      <div popover id="domena_predplatne_1" class="popover_window">
+      <div popover id="domena_predplatne_1" class="popover">
         <form method="get">
-          <p class="popover_window_title">Konec předplatného</p>
-          <p class="popover_window_name">konference-uamt.cz</p>
-          <input class="popover_window_input" type="date" name="konec_predplatneho" value="2026-12-10">
-          <div class="popover_buttons">
-            <button type="button" class="popover_cancel_button" popovertarget="domena_predplatne_1">Zrušit</button>
-            <button type="submit" class="popover_save_button">Uložit</button>
+          <p class="popover_title">Konec předplatného</p>
+          <p class="popover_edited_item">vut.cz</p>
+          <input class="popover_input" type="date" name="konec_predplatneho" value="2026-12-10">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="domena_predplatne_1">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
           </div>
         </form>
       </div>
 
       <!-- okno pro změnu konce záruky -->
-      <div popover id="zarizeni_zaruka_1" class="popover_window">
+      <div popover id="zarizeni_zaruka_1" class="popover">
         <form method="get">
-          <p class="popover_window_title">Konec záruky</p>
-          <p class="popover_window_name">tisk-SE1</p>
-          <input class="popover_window_input" type="date" name="konec_zaruky" value="2025-05-10">
-          <div class="popover_buttons">
-            <button type="button" class="popover_cancel_button" popovertarget="zarizeni_zaruka_1">Zrušit</button>
-            <button type="submit" class="popover_save_button">Uložit</button>
+          <p class="popover_title">Konec záruky</p>
+          <p class="popover_edited_item">server1</p>
+          <input class="popover_input" type="date" name="konec_zaruky" value="2026-12-10">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="zarizeni_zaruka_1">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
           </div>
         </form>
       </div>

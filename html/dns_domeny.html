@@ -5,7 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DNS domény | Evidence zařízení, sítí a DNS domén</title>
-    <style></style>
     <link rel="stylesheet" href="../styles/general.css">
     <link rel="stylesheet" href="../styles/header.css">
     <link rel="stylesheet" href="../styles/sidebar.css">
@@ -41,31 +40,31 @@
       <a class="sidebar_link" href="vyzadujici_pozornost.html">
         <img src="../icons/vyzadujici_pozornost.svg" alt="">
         <span class="sidebar_text">Vyžadující pozornost</span>
-        <span class="sidebar_count_warning">6</span>
+        <span class="sidebar_item_count_warning">6</span>
       </a>
 
       <a class="sidebar_link" href="zarizeni.html">
         <img src="../icons/zarizeni.svg" alt="">
         <span class="sidebar_text">Zařízení</span>
-        <span class="sidebar_count">148</span>
+        <span class="sidebar_item_count">148</span>
       </a>
 
       <a class="sidebar_link" href="site.html">
         <img src="../icons/site.svg" alt="">
         <span class="sidebar_text">Sítě</span>
-        <span class="sidebar_count">23</span>
+        <span class="sidebar_item_count">23</span>
       </a>
 
       <a class="sidebar_link_current_page" href="dns_domeny.html">
         <img src="../icons/dns_domeny.svg" alt="">
         <span class="sidebar_text">DNS domény</span>
-        <span class="sidebar_count">37</span>
+        <span class="sidebar_item_count">12</span>
       </a>
 
       <a class="sidebar_link" href="osoby.html">
         <img src="../icons/osoby.svg" alt="">
         <span class="sidebar_text">Osoby</span>
-        <span class="sidebar_count">52</span>
+        <span class="sidebar_item_count">52</span>
       </a>
 
       <a class="sidebar_link" href="ustavy_budovy_druhy.html">
@@ -76,7 +75,7 @@
       <a class="sidebar_link" href="uzivatele_role.html">
         <img src="../icons/uzivatele.svg" alt="">
         <span class="sidebar_text">Uživatelé a role</span>
-        <span class="sidebar_count">4</span>
+        <span class="sidebar_item_count">4</span>
       </a>
 
       <p class="sidebar_footer">© 2026 FEKT VUT v Brně</p>
@@ -86,8 +85,8 @@
       <h1>DNS domény</h1>
 
       <div class="actions">
-        <button class="add_button">Přidat doménu</button>
-        <form class="filters">
+        <a href="pridat_domenu.html" class="add_button">Přidat doménu</a>
+        <form class="inline_form">
           <input type="text" placeholder="Hledat">
 
           <select>
@@ -100,7 +99,7 @@
           <select>
             <option>Všichni registrátoři</option>
             <option>CESNET</option>
-            <option>WEDOS Internet</option>
+            <option>WEDOS</option>
             <option>Active 24</option>
           </select>
 
@@ -134,58 +133,66 @@
           <tbody>
             <tr>
               <td class="number_cell">1</td>
-              <td>uamt.feec.vutbr.cz</td>
+              <td>vut.cz</td>
               <td>CESNET</td>
               <td>Jan Novák</td>
               <td>Petr Svoboda</td>
               <td>Ústav automatizace a měřicí techniky</td>
-              <td>15. 9. 2027</td>
-              <td><span class="green_tag">Aktivní</span></td>
-              <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              <td>10. 12. 2026</td>
+              <td><span class="red_tag">Vypršelo</span></td>
+              <td>
+                <div class="buttons_row">
+                  <a href="upravit_domenu.html"><img src="../icons/upravit.svg" alt="Upravit"></a>
+                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                </div>
               </td>
             </tr>
             <tr>
               <td class="number_cell">2</td>
-              <td>robotika-fekt.cz</td>
-              <td>WEDOS Internet</td>
-              <td>Jan Novák</td>
+              <td>priklad1</td>
+              <td>WEDOS</td>
+              <td>Eva Dvořáková</td>
               <td>Petr Svoboda</td>
-              <td>Ústav automatizace a měřicí techniky</td>
-              <td>28. 12. 2026</td>
-              <td><span class="yellow_tag">Za 15 dní</span></td>
-              <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              <td>Ústav telekomunikací</td>
+              <td>5. 10. 2026</td>
+              <td><span class="red_tag">Vypršelo</span></td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../icons/upravit.svg" alt="Upravit"></a>
+                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                </div>
               </td>
             </tr>
             <tr>
               <td class="number_cell">3</td>
-              <td>mereni-lab.cz</td>
+              <td>priklad2</td>
               <td>Active 24</td>
-              <td>Eva Dvořáková</td>
-              <td>—</td>
-              <td>Ústav elektroenergetiky</td>
-              <td>9. 1. 2027</td>
-              <td><span class="yellow_tag">Za 27 dní</span></td>
-              <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              <td>Jan Novák</td>
+              <td>Jan Novák</td>
+              <td>Ústav mikroelektroniky</td>
+              <td>13. 1. 2027</td>
+              <td><span class="yellow_tag">Za 18 dní</span></td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../icons/upravit.svg" alt="Upravit"></a>
+                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                </div>
               </td>
             </tr>
             <tr>
               <td class="number_cell">4</td>
-              <td>konference-uamt.cz</td>
-              <td>WEDOS Internet</td>
-              <td>Jan Novák</td>
-              <td>Jan Novák</td>
-              <td>Ústav automatizace a měřicí techniky</td>
-              <td>10. 12. 2026</td>
-              <td><span class="red_tag">Vypršelo</span></td>
-              <td class="buttons_cell">
-                <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+              <td>priklad3</td>
+              <td>WEDOS</td>
+              <td>Petr Svoboda</td>
+              <td>Eva Dvořáková</td>
+              <td>Ústav elektroenergetiky</td>
+              <td>18. 1. 2027</td>
+              <td><span class="yellow_tag">Za 23 dní</span></td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../icons/upravit.svg" alt="Upravit"></a>
+                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                </div>
               </td>
             </tr>
             <tr>

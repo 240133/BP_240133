@@ -1,0 +1,23 @@
+/* vlastnosti specifické pro ustavy_budovy_druhy.html */
+
+
+/* V layout.css je table_title definovaný pomocí display: flex 
+a justify-content: space-between; tudíž je potřeba vytvořit
+speciální třídu table_item_count, která zajistí, že span 
+určený pro zobrazení počtu evidovaných ústavů, budov a druhů
+zařízení bude počet zobrazovat vedle názvu a ne mezi názvem a 
+červeným tlačítkem přidat */
+/* >>>>>--------------------------------------------------------------- */
+.table_item_count {
+  margin-left: 8px;
+  margin-right: auto;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 10px;
+  background-color: #f3f4f6;
+  font-size: 12px;
+  color: #6b7280;
+}
+/* ---------------------------------------------------------------<<<<< */

@@ -68,7 +68,7 @@ nav {
   flex: 1;
 }
 
-.sidebar_count {
+.sidebar_item_count {
   font-size: 12px;
   padding-top: 2px;
   padding-bottom: 2px;
@@ -79,7 +79,7 @@ nav {
   color: #6b7280;
 }
 
-.sidebar_count_warning {
+.sidebar_item_count_warning {
   font-size: 12px;
   padding-top: 2px;
   padding-bottom: 2px;

@@ -6,20 +6,11 @@ body {
 }
 
 main {
-  /* main je vysoký jako okno obrazovky bez hlavičky (80px) */
-  box-sizing: border-box;
-  height: calc(100vh - 80px);
-  /* 
-  nadpis, filtry a tabulku dáme pod sebe pomocí flex. 
-  použitím flex dosáhneme toho, že v případě, že se tabulka nevejde
-  do okna prohlížeče, tak se její velikost zmenší a nepřeteče mimo main
-  */
-  display: flex;
-  flex-direction: column;
   padding-top: 30px;
   padding-bottom: 30px;
   padding-left: 40px;
   padding-right: 40px;
+  min-width: min-content;
 }
 
 main h1 {
@@ -30,120 +21,120 @@ main h1 {
   font-size: 26px;
 }
 
-.filters {
+/* form je defaultně display: block element. Změníme form na
+display: inline, aby inline-block elementy v něm byly za sebou
+jako slova v textu. display: inline-block by z formu udělal
+"krabičku", která by v případě zalomení vzala všechny elementy s sebou */
+.inline_form {
   display: inline;
 }
 
-
-
-
-
-/* nastaveni pro vsechny prvky v actions radku */
-
-.actions input,
-.actions select,
-.actions button {
-  margin-right: 6px;
-  margin-bottom: 10px;
+/* jednotný vzhled (input, select, button, a) v celé seminární práci, 
+display: inline-block je tam kvůli odkazům <a>, ty mají defaultně 
+display: inline, takže se jejich padding nahoře a dole nepočítá do 
+výšky řádku a <a> by se překrýval s prvky pod ním */
+input,
+select,
+.add_button,
+.save_button,
+.search_button,
+.cancel_button {
+  display: inline-block;
+  text-decoration: none;
+  /* margin-bottom: 10px;
+  margin-top: 10px; */
   padding-top: 10px;
   padding-bottom: 10px;
-  padding-left: 10px;
-  padding-right: 10px;
+  padding-left: 13px;
+  padding-right: 13px;
   border-width: 1px;
   border-style: solid;
-  border-color: #d1d5db;
   border-radius: 10px;
   font-size: 14px;
-  background-color: white;
 }
 
-/* fixni velikost input a select */
-
+/* aby (input, select, button, a) v actions menu nebyly 
+hned u sebe, je jim nastaven margin-right a margin-bottom */
 .actions input,
-.actions select {
-  box-sizing: border-box;
-  width: 160px;
+.actions select,
+.actions .add_button,
+.actions .save_button,
+.actions .search_button,
+.actions .cancel_button {
+  margin-right: 6px;
+  margin-bottom: 10px;
 }
 
-/* buttony pro přidání položky a hledat jsou občas zbytečně velké,
-velikost nebude fixni ale mění se podle obsahu */
-
-.actions button {
+/* kurzor a hover pro (input, select, button, a) */
+.add_button,
+.save_button,
+.search_button,
+.cancel_button {
   cursor: pointer;
-  padding-left: 16px;
-  padding-right: 16px;
-}
-
-.actions .add_button {
-  background-color: #c24638;
-  border-color: #c24638;
-  color: white;
   transition: 0.10s;
-  cursor: pointer;
 }
 
-.actions .add_button:hover {
+.add_button:hover,
+.save_button:hover,
+.search_button:hover,
+.cancel_button:hover {
   opacity: 0.8;
 }
 
-.actions .search_button {
+/* barvy a rámečky pro (input, select, button, a) */
+input,
+select {
+  border-color: #d1d5db;
+  background-color: white;
+}
+
+.add_button,
+.save_button {
+  background-color: #c24638;
+  border-color: #c24638;
+  color: white;
+}
+
+.search_button {
   background-color: white;
   border-color: #c24638;
   color: #c24638;
-  cursor: pointer;
-  transition: 0.10s;
 }
 
-.actions .search_button:hover {
-  opacity: 0.8;
-}
-
-/* přidání další položky, a href bude vypadat jako zbytek tlačítek 
-pravidla jsou stejná jako pro buttony, akorát a href nastavíme 
-display: inline-block; a text-decoration: none; */
-
-
-.actions .add_link {
-  display: inline-block;
-  text-decoration: none;
-  margin-right: 6px;
-  margin-bottom: 10px;
-  padding-top: 10px;
-  padding-bottom: 10px;
-  padding-left: 16px;
-  padding-right: 16px;
-  border-width: 1px;
-  border-style: solid;
-  border-radius: 10px;
-  font-size: 14px;
-  background-color: #c24638;
-  border-color: #c24638;
-  color: white;
-  transition: 0.10s;
-  cursor: pointer;
-}
-
-.actions .add_link:hover {
-  opacity: 0.8;
+.cancel_button {
+  background-color: white;
+  border-color: #d1d5db;
+  color: #374151;
 }
 
 
 
 
 
-/* layout pro tabulky */
+/* layout pro tabulky s daty */
 
 .table_card {
   background-color: white;
   border-radius: 15px;
   box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.08);
-  /* overflow: auto; --- jelikož je tabulka v divu table_card, 
-    který má border-radius, tabulka by přesahovala ven a nebyly 
-    by oblé okraje. Pomocí overflow: auto se přesahující 
-    části skryjí a okraje zůstanou oblé. Navíc v případě, že
-    se obsah tabulky nevejde, objeví se posuvníky */
+  /* overflow: auto; --- jelikož je tabulka v divu table_card,
+    který má border-radius, tabulka by přesahovala ven a nebyly
+    by oblé okraje. Pomocí overflow: auto se přesahující
+    části skryjí a okraje zůstanou oblé. */
   overflow: auto;
   scrollbar-width: thin;
+}
+
+.table_title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  padding-right: 16px;
+  padding-left: 16px;
+  font-size: 16px;
+  font-weight: bold;
 }
 
 table {
@@ -188,12 +179,15 @@ table td {
   line-height: 1.4;
 }
 
-/* buňka s tlačítky upravit a smazat: tlačítka u pravého okraje */
-.buttons_cell {
-  text-align: right;
-}
-
-table button {
+/* tlačítka a odkazy v tabulkách (upravit, smazat),
+display: flex vycentruje ikonu uvnitř, box-sizing: border-box
+je kvůli <a>, aby 32px bylo i s rámečkem jako u <button> */
+table button,
+table a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
   width: 32px;
   height: 32px;
   border-width: 1px;
@@ -204,7 +198,18 @@ table button {
   cursor: pointer;
 }
 
-table button:hover {
+/* elementy v tabulce (a, button) mají výše display: flex
+kvůli vycentrování ikony, a tak by byly pod sebou jako bloky.
+Proto jsou obalené do divu buttons_row, který je pomocí
+display: flex dá vedle sebe */
+.buttons_row {
+  display: flex;
+  justify-content: flex-end;
+  column-gap: 4px;
+}
+
+table button:hover,
+table a:hover {
   background-color: #f3f4f6;
 }
 
@@ -216,8 +221,69 @@ table img {
 
 
 
+.card {
+  padding: 24px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.08);
+}
+
+/* prázdná neviditelná karta bez obsahu a pozadí. Slouží
+jen k vyplnění místa vedle viditelných karet, aby nebyly 
+přes celou šířku. Padding je stejný jako u .card,
+aby měly všechny karty v řádku stejnou šířku. */
+.empty_invisible_card {
+  padding: 24px;
+}
+
+.card_title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.card_row {
+  display: flex;
+  align-items: center;
+  color: black;
+  font-size: 14px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.card_row span {
+  width: 170px;
+  flex-shrink: 0;
+}
+
+.card_row input,
+.card_row select {
+  flex: 1;
+  /* pokud bych chtěl input pod svůj obsah
+  width: 0;
+  min-width: 40px; */
+  max-width: 300px;
+  box-sizing: border-box;
+  height: 34px;
+  padding-right: 10px;
+  padding-left: 10px;
+  padding-top: 1px;
+  padding-bottom: 1px;
+  border-radius: 8px;
+  border-color: #ccc;
+  border-width: 1px;
+  border-style: solid;
+  font-size: 14px;
+}
+
+
+
 
 /* barevné štítky */
+/* >>>>>--------------------------------------------------------------- */
 .green_tag,
 .yellow_tag,
 .red_tag {
@@ -244,79 +310,89 @@ table img {
   background-color: #fee2e2;
   color: #b91c1c;
 }
+/* ---------------------------------------------------------------<<<<< */
 
 
 
 
 
-/* způsob jak realizovat více tabulek vedle sebe ve stejném poměru */
-
-.more_tables_side_by_side {
+/* způsob jak realizovat více tabulek vedle sebe ve stejném poměru  */
+/* >>>>>--------------------------------------------------------------- */
+.cards_side_by_side {
   display: flex;
   column-gap: 20px;
-  /* min-height: 0; --- 
-  dovolí flexbox prvku se zmenšit pod velikost sveho obsahu */
-  min-height: 0;
+  margin-bottom: 20px;
 }
 
-/* flex: 1; --- 
-každá table_card bude mít flex: 1; tudíž budou všechny 
+/* každá table_card bude mít flex: 1; tudíž budou všechny
 table_card poměrově stejně velké */
-.more_tables_side_by_side .table_card {
+.cards_side_by_side .table_card {
   flex: 1;
 }
 
-/* flex: 1; --- 
-každá form_card bude mít flex: 1; tudíž budou všechny 
-form_card poměrově stejně velké */
-.more_tables_side_by_side .form_card {
+/* flex: 1; ---
+každá card bude mít flex: 1; tudíž budou všechny
+card poměrově stejně velké */
+.cards_side_by_side .card {
   flex: 1;
 }
 
+/* každá empty_invisible_card bude mít flex: 1; tudíž bude
+stejně velká jako ostatní karty v řádku */
+.cards_side_by_side .empty_invisible_card {
+  flex: 1;
+}
+/* ---------------------------------------------------------------<<<<< */
 
 
 
 
-/* společné vlastnosti pro všechny popover okna */
 
-.popover_window {
+/* společné vlastnosti pro všechna popover okna */
+/* >>>>>--------------------------------------------------------------- */
+.popover {
   border: none;
   border-radius: 15px;
   padding: 24px;
   box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, 0.2);
 }
 
-.popover_window::backdrop {
+.popover::backdrop {
   background-color: rgba(0, 0, 0, 0.4);
 }
 
-.popover_buttons {
-  display: flex;
-  justify-content: flex-end;
-  column-gap: 10px;
-  margin-top: 20px;
+.popover_title {
+  font-size: 17px;
+  font-weight: bold;
 }
 
-.popover_buttons button {
-  padding-top: 8px;
-  padding-bottom: 8px;
-  padding-left: 16px;
-  padding-right: 16px;
+.popover_edited_item {
+  margin-top: 4px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.popover_input_label {
+  margin-top: 12px;
+  margin-bottom: 4px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.popover_input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
   border-width: 1px;
   border-style: solid;
+  border-color: #d1d5db;
   border-radius: 10px;
   font-size: 14px;
-  cursor: pointer;
 }
 
-.popover_cancel_button {
-  background-color: white;
-  border-color: #d1d5db;
-  color: #374151;
+.popover .actions {
+  margin-top: 20px;
+  text-align: center;
 }
-
-.popover_save_button {
-  background-color: #c24638;
-  border-color: #c24638;
-  color: white;
-}
+/* ---------------------------------------------------------------<<<<< */

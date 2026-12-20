@@ -5,12 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ústavy, budovy, druhy zařízení | Evidence zařízení, sítí a DNS domén</title>
-    <style></style>
     <link rel="stylesheet" href="../styles/general.css">
     <link rel="stylesheet" href="../styles/header.css">
     <link rel="stylesheet" href="../styles/sidebar.css">
     <link rel="stylesheet" href="../styles/layout.css">
-    <link rel="stylesheet" href="../styles/ustavy_budovy_druhy.css">
+    <link rel="stylesheet" href="../styles/specific/ustavy_budovy_druhy.css">
   </head>
 
   <body>
@@ -42,31 +41,31 @@
       <a class="sidebar_link" href="vyzadujici_pozornost.html">
         <img src="../icons/vyzadujici_pozornost.svg" alt="">
         <span class="sidebar_text">Vyžadující pozornost</span>
-        <span class="sidebar_count_warning">6</span>
+        <span class="sidebar_item_count_warning">6</span>
       </a>
 
       <a class="sidebar_link" href="zarizeni.html">
         <img src="../icons/zarizeni.svg" alt="">
         <span class="sidebar_text">Zařízení</span>
-        <span class="sidebar_count">148</span>
+        <span class="sidebar_item_count">148</span>
       </a>
 
       <a class="sidebar_link" href="site.html">
         <img src="../icons/site.svg" alt="">
         <span class="sidebar_text">Sítě</span>
-        <span class="sidebar_count">23</span>
+        <span class="sidebar_item_count">23</span>
       </a>
 
       <a class="sidebar_link" href="dns_domeny.html">
         <img src="../icons/dns_domeny.svg" alt="">
         <span class="sidebar_text">DNS domény</span>
-        <span class="sidebar_count">37</span>
+        <span class="sidebar_item_count">37</span>
       </a>
 
       <a class="sidebar_link" href="osoby.html">
         <img src="../icons/osoby.svg" alt="">
         <span class="sidebar_text">Osoby</span>
-        <span class="sidebar_count">52</span>
+        <span class="sidebar_item_count">52</span>
       </a>
 
       <a class="sidebar_link_current_page" href="ustavy_budovy_druhy.html">
@@ -77,7 +76,7 @@
       <a class="sidebar_link" href="uzivatele_role.html">
         <img src="../icons/uzivatele.svg" alt="">
         <span class="sidebar_text">Uživatelé a role</span>
-        <span class="sidebar_count">4</span>
+        <span class="sidebar_item_count">4</span>
       </a>
 
       <p class="sidebar_footer">© 2026 FEKT VUT v Brně</p>
@@ -86,12 +85,13 @@
     <main>
       <h1>Ústavy, budovy, druhy zařízení</h1>
 
-      <div class="more_tables_side_by_side">
+      <div class="cards_side_by_side">
 
         <div class="table_card">
           <div class="table_title">
             <span>Ústavy</span>
-            <button>Přidat</button>
+            <span class="table_item_count">12</span>
+            <button class="add_button" popovertarget="pridat_ustav">Přidat</button>
           </div>
           <table>
             <thead>
@@ -112,9 +112,11 @@
                 <td>64</td>
                 <td>21</td>
                 <td>14</td>
-                <td class="buttons_cell">
-                  <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                <td>
+                  <div class="buttons_row">
+                    <button popovertarget="upravit_ustav"><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
                 </td>
               </tr>
               <tr>
@@ -123,9 +125,11 @@
                 <td>41</td>
                 <td>15</td>
                 <td>9</td>
-                <td class="buttons_cell">
-                  <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
                 </td>
               </tr>
               <tr>
@@ -134,9 +138,11 @@
                 <td>29</td>
                 <td>10</td>
                 <td>6</td>
-                <td class="buttons_cell">
-                  <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
                 </td>
               </tr>
               <tr>
@@ -145,9 +151,11 @@
                 <td>14</td>
                 <td>6</td>
                 <td>8</td>
-                <td class="buttons_cell">
-                  <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
                 </td>
               </tr>
               <tr>
@@ -277,7 +285,8 @@
         <div class="table_card">
           <div class="table_title">
             <span>Budovy</span>
-            <button>Přidat</button>
+            <span class="table_item_count">4</span>
+            <button class="add_button" popovertarget="pridat_budovu">Přidat</button>
           </div>
           <table>
             <thead>
@@ -294,36 +303,44 @@
                 <td class="number_cell">1</td>
                 <td>T12</td>
                 <td>97</td>
-                <td class="buttons_cell">
-                  <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                <td>
+                  <div class="buttons_row">
+                    <button popovertarget="upravit_budovu"><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
                 </td>
               </tr>
               <tr>
                 <td class="number_cell">2</td>
                 <td>T8</td>
                 <td>21</td>
-                <td class="buttons_cell">
-                  <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
                 </td>
               </tr>
               <tr>
                 <td class="number_cell">3</td>
                 <td>T10</td>
                 <td>14</td>
-                <td class="buttons_cell">
-                  <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
                 </td>
               </tr>
               <tr>
                 <td class="number_cell">4</td>
-                <td>SE1</td>
+                <td>priklad1</td>
                 <td>38</td>
-                <td class="buttons_cell">
-                  <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
                 </td>
               </tr>
               <tr>
@@ -423,7 +440,8 @@
         <div class="table_card">
           <div class="table_title">
             <span>Druhy zařízení</span>
-            <button>Přidat</button>
+            <span class="table_item_count">4</span>
+            <button class="add_button" popovertarget="pridat_druh">Přidat</button>
           </div>
           <table>
             <thead>
@@ -440,36 +458,44 @@
                 <td class="number_cell">1</td>
                 <td>Server</td>
                 <td>12</td>
-                <td class="buttons_cell">
-                  <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                <td>
+                  <div class="buttons_row">
+                    <button popovertarget="upravit_druh"><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
                 </td>
               </tr>
               <tr>
                 <td class="number_cell">2</td>
                 <td>Switch</td>
-                <td>31</td>
-                <td class="buttons_cell">
-                  <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                <td>45</td>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
                 </td>
               </tr>
               <tr>
                 <td class="number_cell">3</td>
                 <td>Router</td>
-                <td>4</td>
-                <td class="buttons_cell">
-                  <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                <td>20</td>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
                 </td>
               </tr>
               <tr>
                 <td class="number_cell">4</td>
                 <td>Access point</td>
-                <td>22</td>
-                <td class="buttons_cell">
-                  <button><img src="../icons/upravit.svg" alt="Upravit"></button>
-                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                <td>6</td>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
                 </td>
               </tr>
               <tr>
@@ -565,6 +591,87 @@
             </tbody>
           </table>
         </div>
+      </div>
+
+      <!-- okno pro přidání (ústavy) -->
+      <div popover id="pridat_ustav" class="popover">
+        <form method="get">
+          <p class="popover_title">Přidat ústav</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" placeholder="např. Ústav automatizace a měřicí techniky">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="pridat_ustav">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- okno pro úpravu (ústavy) -->
+      <div popover id="upravit_ustav" class="popover">
+        <form method="get">
+          <p class="popover_title">Upravit ústav</p>
+          <p class="popover_edited_item">Ústav automatizace a měřicí techniky</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" value="Ústav automatizace a měřicí techniky">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="upravit_ustav">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- okno pro přidání (budovy) -->
+      <div popover id="pridat_budovu" class="popover">
+        <form method="get">
+          <p class="popover_title">Přidat budovu</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" placeholder="např. T12">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="pridat_budovu">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- okno pro úpravu (budovy) -->
+      <div popover id="upravit_budovu" class="popover">
+        <form method="get">
+          <p class="popover_title">Upravit budovu</p>
+          <p class="popover_edited_item">T12</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" value="T12">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="upravit_budovu">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- okno pro přidání (druhy zařízení) -->
+      <div popover id="pridat_druh" class="popover">
+        <form method="get">
+          <p class="popover_title">Přidat druh zařízení</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" placeholder="např. Server">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="pridat_druh">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- okno pro úpravu (druhy zařízení) -->
+      <div popover id="upravit_druh" class="popover">
+        <form method="get">
+          <p class="popover_title">Upravit druh zařízení</p>
+          <p class="popover_edited_item">Server</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" value="Server">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="upravit_druh">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
       </div>
 
     </main>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Přidat doménu | Evidence zařízení, sítí a DNS domén</title>
+    <link rel="stylesheet" href="../styles/general.css">
+    <link rel="stylesheet" href="../styles/header.css">
+    <link rel="stylesheet" href="../styles/sidebar.css">
+    <link rel="stylesheet" href="../styles/layout.css">
+  </head>
+
+  <body>
+
+    <header>
+      <div class="left_section">
+        <img src="../pictures/vut_logo.svg" alt="Logo VUT v Brně">
+      </div>
+
+      <div class="middle_section">
+        <p>Evidence zařízení, sítí a DNS domén</p>
+      </div>
+
+      <div class="right_section">
+        <div class="current_user">
+          <p class="current_user_name">Dominik Baričák</p>
+          <p class="current_user_role">Administrátor</p>
+        </div>
+        <a class="logout_button" href="../index.html">
+          <img src="../icons/odhlasit.svg" alt="">
+          <p>Odhlásit</p>
+        </a>
+      </div>
+    </header>
+
+    <nav>
+      <span class="sidebar_description">Evidence</span>
+
+      <a class="sidebar_link" href="vyzadujici_pozornost.html">
+        <img src="../icons/vyzadujici_pozornost.svg" alt="">
+        <span class="sidebar_text">Vyžadující pozornost</span>
+        <span class="sidebar_item_count_warning">6</span>
+      </a>
+
+      <a class="sidebar_link" href="zarizeni.html">
+        <img src="../icons/zarizeni.svg" alt="">
+        <span class="sidebar_text">Zařízení</span>
+        <span class="sidebar_item_count">148</span>
+      </a>
+
+      <a class="sidebar_link" href="site.html">
+        <img src="../icons/site.svg" alt="">
+        <span class="sidebar_text">Sítě</span>
+        <span class="sidebar_item_count">23</span>
+      </a>
+
+      <a class="sidebar_link_current_page" href="dns_domeny.html">
+        <img src="../icons/dns_domeny.svg" alt="">
+        <span class="sidebar_text">DNS domény</span>
+        <span class="sidebar_item_count">37</span>
+      </a>
+
+      <a class="sidebar_link" href="osoby.html">
+        <img src="../icons/osoby.svg" alt="">
+        <span class="sidebar_text">Osoby</span>
+        <span class="sidebar_item_count">52</span>
+      </a>
+
+      <a class="sidebar_link" href="ustavy_budovy_druhy.html">
+        <img src="../icons/ustavy_budovy_druhy.svg" alt="">
+        <span class="sidebar_text">Ústavy, budovy,<br>druhy zařízení</span>
+      </a>
+
+      <a class="sidebar_link" href="uzivatele_role.html">
+        <img src="../icons/uzivatele.svg" alt="">
+        <span class="sidebar_text">Uživatelé a role</span>
+        <span class="sidebar_item_count">4</span>
+      </a>
+
+      <p class="sidebar_footer">© 2026 FEKT VUT v Brně</p>
+    </nav>
+
+    <main>
+
+      <h1>Přidat doménu</h1>
+      <div class="actions">
+        <a href="dns_domeny.html" class="cancel_button">Zrušit</a>
+        <a href="dns_domeny.html" class="save_button">Uložit</a>
+      </div>
+
+      <div class="cards_side_by_side">
+
+        <div class="card">
+          <div class="card_title">
+            <span>Údaje o doméně</span>
+          </div>
+
+          <div class="card_row">
+            <span>Název</span>
+            <input type="text" placeholder="např. vut.cz">
+          </div>
+
+          <div class="card_row">
+            <span>Registrátor</span>
+            <select>
+              <option>Vyberte registrátora</option>
+              <option>CESNET</option>
+              <option>WEDOS</option>
+              <option>Active 24</option>
+            </select>
+          </div>
+
+          <div class="card_row">
+            <span>Administrativní kontakt</span>
+            <select>
+              <option>Vyberte osobu</option>
+              <option>Jan Novák</option>
+              <option>Petr Svoboda</option>
+              <option>Eva Dvořáková</option>
+            </select>
+          </div>
+
+          <div class="card_row">
+            <span>Technický kontakt</span>
+            <select>
+              <option>Vyberte osobu</option>
+              <option>Jan Novák</option>
+              <option>Petr Svoboda</option>
+              <option>Eva Dvořáková</option>
+            </select>
+          </div>
+
+          <div class="card_row">
+            <span>Ústav</span>
+            <select>
+              <option>Vyberte ústav</option>
+              <option>Ústav automatizace a měřicí techniky</option>
+              <option>Ústav telekomunikací</option>
+              <option>Ústav elektroenergetiky</option>
+            </select>
+          </div>
+
+          <div class="card_row">
+            <span>Konec předplatného</span>
+            <input type="date">
+          </div>
+        </div>
+
+        <div class="empty_invisible_card"></div>
+        <div class="empty_invisible_card"></div>
+      </div>
+
+    </main>
+
+  </body>
+
+</html>

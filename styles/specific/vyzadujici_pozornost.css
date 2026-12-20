@@ -1,0 +1,14 @@
+/* vlastnosti specifické pro vyzadujici_pozornost.html */
+
+
+/* V layout.css je table_title definovaný pomocí display: flex 
+a justify-content: space-between. Této třídy se využívá i zde, 
+jen je třeba ikonu zmenšit na 20px a posunout dál od pravého
+okraje karty, aby byla zarovnaná nad ikonami pro úpravu konce 
+předplatného a záruky. */
+/* >>>>>--------------------------------------------------------------- */
+.table_title img {
+  height: 20px;
+  margin-right: 3px;
+}
+/* ---------------------------------------------------------------<<<<< */

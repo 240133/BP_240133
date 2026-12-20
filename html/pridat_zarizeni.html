@@ -4,13 +4,12 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zařízení | Evidence zařízení, sítí a DNS domén</title>
-    <style></style>
+    <title>Přidat zařízení | Evidence zařízení, sítí a DNS domén</title>
     <link rel="stylesheet" href="../styles/general.css">
     <link rel="stylesheet" href="../styles/header.css">
     <link rel="stylesheet" href="../styles/sidebar.css">
     <link rel="stylesheet" href="../styles/layout.css">
-    <link rel="stylesheet" href="../styles/pridat_zarizeni.css">
+    <link rel="stylesheet" href="../styles/specific/pridat_zarizeni.css">
   </head>
 
   <body>
@@ -42,31 +41,31 @@
       <a class="sidebar_link" href="vyzadujici_pozornost.html">
         <img src="../icons/vyzadujici_pozornost.svg" alt="">
         <span class="sidebar_text">Vyžadující pozornost</span>
-        <span class="sidebar_count_warning">6</span>
+        <span class="sidebar_item_count_warning">6</span>
       </a>
 
       <a class="sidebar_link_current_page" href="zarizeni.html">
         <img src="../icons/zarizeni.svg" alt="">
         <span class="sidebar_text">Zařízení</span>
-        <span class="sidebar_count">148</span>
+        <span class="sidebar_item_count">148</span>
       </a>
 
       <a class="sidebar_link" href="site.html">
         <img src="../icons/site.svg" alt="">
         <span class="sidebar_text">Sítě</span>
-        <span class="sidebar_count">23</span>
+        <span class="sidebar_item_count">23</span>
       </a>
 
       <a class="sidebar_link" href="dns_domeny.html">
         <img src="../icons/dns_domeny.svg" alt="">
         <span class="sidebar_text">DNS domény</span>
-        <span class="sidebar_count">37</span>
+        <span class="sidebar_item_count">37</span>
       </a>
 
       <a class="sidebar_link" href="osoby.html">
         <img src="../icons/osoby.svg" alt="">
         <span class="sidebar_text">Osoby</span>
-        <span class="sidebar_count">52</span>
+        <span class="sidebar_item_count">52</span>
       </a>
 
       <a class="sidebar_link" href="ustavy_budovy_druhy.html">
@@ -77,7 +76,7 @@
       <a class="sidebar_link" href="uzivatele_role.html">
         <img src="../icons/uzivatele.svg" alt="">
         <span class="sidebar_text">Uživatelé a role</span>
-        <span class="sidebar_count">4</span>
+        <span class="sidebar_item_count">4</span>
       </a>
 
       <p class="sidebar_footer">© 2026 FEKT VUT v Brně</p>
@@ -86,25 +85,460 @@
     <main>
 
       <h1>Přidat zařízení</h1>
-      <div class="more_tables_side_by_side">
-      
-        <div class="form_card">
+      <div class="actions">
+        <a href="zarizeni.html" class="cancel_button">Zrušit</a>
+        <a href="zarizeni.html" class="save_button">Uložit</a>
+      </div>
+
+      <div class="cards_side_by_side">
+
+        <div class="card">
+          <div class="card_title">
+            <span>Základní údaje</span>
+          </div>
+
+          <div class="card_row">
+            <span>Název</span>
+            <input type="text" placeholder="např. pocitac1">
+          </div>
+
+          <div class="card_row">
+            <span>Druh zařízení</span>
+            <select>
+              <option>Vyberte druh zařízení</option>
+              <option>Server</option>
+              <option>Switch</option>
+              <option>Router</option>
+              <option>Access point</option>
+              <option>Extender</option>
+              <option>Stolní počítač</option>
+              <option>Notebook</option>
+              <option>Tiskárna</option>
+            </select>
+          </div>
+
+          <div class="card_row">
+            <span>Výrobce</span>
+            <input type="text" placeholder="např. Dell">
+          </div>
+
+          <div class="card_row">
+            <span>Model</span>
+            <input type="text" placeholder="např. OptiPlex 7010">
+          </div>
+
+          <div class="card_row">
+            <span>SAP označení</span>
+            <input type="text" placeholder="např. 123456">
+          </div>
+
+          <div class="card_row">
+            <span>Využití zařízení</span>
+            <input type="text" placeholder="např. výuka">
+          </div>
+
+          <div class="card_row">
+            <span>Datum pořízení</span>
+            <input type="date">
+          </div>
+
+          <div class="card_row">
+            <span>Konec záruky</span>
+            <input type="date">
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card_title">
+            <span>Umístění, síť a odpovědnost</span>
+          </div>
+
+          <div class="card_row">
+            <span>Budova</span>
+            <select>
+              <option>Vyberte budovu</option>
+              <option>T12</option>
+              <option>T10</option>
+              <option>T8</option>
+            </select>
+          </div>
+
+          <div class="card_row">
+            <span>Místnost</span>
+            <input type="text" placeholder="např. SE1.101">
+          </div>
+
+          <div class="card_row">
+            <span>IPv4 adresa</span>
+            <input type="text" placeholder="např. 83.164.42.10">
+          </div>
+
+          <div class="card_row">
+            <span>IPv6 adresa</span>
+            <input type="text" placeholder="např. 2a07:5c1:3e9:12::10">
+          </div>
+
+          <div class="card_row">
+            <span>MAC adresa</span>
+            <input type="text" placeholder="např. 00:11:22:33:44:55">
+          </div>
+
+          <div class="card_row">
+            <span>Ústav</span>
+            <select>
+              <option>Vyberte ústav</option>
+              <option>Ústav automatizace a měřicí techniky</option>
+              <option>Ústav telekomunikací</option>
+              <option>Ústav elektroenergetiky</option>
+            </select>
+          </div>
+
+          <div class="card_row">
+            <span>Zodpovědná osoba</span>
+            <select>
+              <option>Vyberte osobu</option>
+              <option>Jan Novák</option>
+              <option>Petr Svoboda</option>
+              <option>Eva Dvořáková</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card_title">
+            <span>Komponenty</span>
+          </div>
+
+          <div class="card_row">
+            <span>Procesor</span>
+            <input type="text" placeholder="např. Intel Core i5">
+          </div>
+
+          <div class="card_row">
+            <span>Operační paměť</span>
+            <input type="text" placeholder="např. 16 GB">
+          </div>
+
+          <div class="card_row">
+            <span>Základní deska</span>
+            <input type="text" placeholder="např. Asus">
+          </div>
+
+          <div class="card_row">
+            <span>Napájecí zdroj</span>
+            <input type="text" placeholder="např. Corsair 300 W">
+          </div>
+        </div>
+      </div>
+
+      <div class="cards_side_by_side">
+
+        <div class="table_card">
           <div class="table_title">
-            <span>Domény s blížícím se koncem předplatného</span>
+            <span>Síťové adaptéry</span>
+            <button type="button" class="add_button" popovertarget="pridat_adapter">Přidat</button>
           </div>
           <table>
+            <thead>
+              <tr>
+                <th class="number_cell">#</th>
+                <th>Název</th>
+                <th></th>
+              </tr>
+            </thead>
 
+            <tbody>
+              <tr>
+                <td class="number_cell">1</td>
+                <td>TP-Link TX401</td>
+                <td>
+                  <div class="buttons_row">
+                    <button type="button" popovertarget="upravit_adapter"><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button type="button"><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">2</td>
+                <td>Intel X550-T2</td>
+                <td>
+                  <div class="buttons_row">
+                    <button type="button" popovertarget="upravit_adapter"><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button type="button"><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
           </table>
         </div>
-      
-        <div class="form_card">
+
+        <div class="table_card">
           <div class="table_title">
-            <span>Zařízení s končící zárukou</span>
+            <span>Disky</span>
+            <button type="button" class="add_button" popovertarget="pridat_disk">Přidat</button>
           </div>
           <table>
+            <thead>
+              <tr>
+                <th class="number_cell">#</th>
+                <th>Název</th>
+                <th>RAID pole</th>
+                <th></th>
+              </tr>
+            </thead>
 
+            <tbody>
+              <tr>
+                <td class="number_cell">1</td>
+                <td>Samsung 870 EVO 500 GB</td>
+                <td>RAID 1 – systém</td>
+                <td>
+                  <div class="buttons_row">
+                    <button type="button" popovertarget="upravit_disk"><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button type="button"><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">2</td>
+                <td>Samsung 870 EVO 500 GB</td>
+                <td>RAID 1 – systém</td>
+                <td>
+                  <div class="buttons_row">
+                    <button type="button" popovertarget="upravit_disk"><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button type="button"><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">3</td>
+                <td>WD Red 2 TB</td>
+                <td>RAID 5 – data</td>
+                <td>
+                  <div class="buttons_row">
+                    <button type="button" popovertarget="upravit_disk"><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button type="button"><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">4</td>
+                <td>WD Red 2 TB</td>
+                <td>RAID 5 – data</td>
+                <td>
+                  <div class="buttons_row">
+                    <button type="button" popovertarget="upravit_disk"><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button type="button"><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">5</td>
+                <td>WD Red 2 TB</td>
+                <td>RAID 5 – data</td>
+                <td>
+                  <div class="buttons_row">
+                    <button type="button" popovertarget="upravit_disk"><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button type="button"><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">6</td>
+                <td>Kingston A400 480 GB</td>
+                <td>Bez RAID pole</td>
+                <td>
+                  <div class="buttons_row">
+                    <button type="button" popovertarget="upravit_disk"><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button type="button"><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
           </table>
         </div>
+
+        <div class="table_card">
+          <div class="table_title">
+            <span>RAID pole</span>
+            <button type="button" class="add_button" popovertarget="pridat_raid">Přidat</button>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th class="number_cell">#</th>
+                <th>Název</th>
+                <th>Typ</th>
+                <th>Úroveň</th>
+                <th>Počet disků</th>
+                <th>Kapacita (GB)</th>
+                <th></th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td class="number_cell">1</td>
+                <td>RAID 1 – systém</td>
+                <td>Hardwarový</td>
+                <td>RAID 1</td>
+                <td>2</td>
+                <td>500</td>
+                <td>
+                  <div class="buttons_row">
+                    <button type="button" popovertarget="upravit_raid"><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button type="button"><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">2</td>
+                <td>RAID 5 – data</td>
+                <td>Softwarový</td>
+                <td>RAID 5</td>
+                <td>3</td>
+                <td>4000</td>
+                <td>
+                  <div class="buttons_row">
+                    <button type="button" popovertarget="upravit_raid"><img src="../icons/upravit.svg" alt="Upravit"></button>
+                    <button type="button"><img src="../icons/smazat.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- okno pro přidání síťového adaptéru -->
+      <div popover id="pridat_adapter" class="popover">
+        <form method="get">
+          <p class="popover_title">Přidat síťový adaptér</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" placeholder="např. Intel 1 GbE">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="pridat_adapter">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- okno pro úpravu síťového adaptéru -->
+      <div popover id="upravit_adapter" class="popover">
+        <form method="get">
+          <p class="popover_title">Upravit síťový adaptér</p>
+          <p class="popover_edited_item">Intel I219-LM 1 GbE</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" value="Intel I219-LM 1 GbE">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="upravit_adapter">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- okno pro přidání disku -->
+      <div popover id="pridat_disk" class="popover">
+        <form method="get">
+          <p class="popover_title">Přidat disk</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" placeholder="např. Samsung 500 GB">
+          <p class="popover_input_label">RAID pole</p>
+          <select class="popover_input" name="raid_pole">
+            <option>Bez RAID pole</option>
+            <option>RAID 1 – systém</option>
+            <option>RAID 5 – data</option>
+          </select>
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="pridat_disk">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- okno pro úpravu disku -->
+      <div popover id="upravit_disk" class="popover">
+        <form method="get">
+          <p class="popover_title">Upravit disk</p>
+          <p class="popover_edited_item">Samsung 870 EVO 500 GB</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" value="Samsung 870 EVO 500 GB">
+          <p class="popover_input_label">RAID pole</p>
+          <select class="popover_input" name="raid_pole">
+            <option>Bez RAID pole</option>
+            <option selected>RAID 1 – systém</option>
+            <option>RAID 5 – data</option>
+          </select>
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="upravit_disk">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- okno pro přidání RAID pole -->
+      <div popover id="pridat_raid" class="popover">
+        <form method="get">
+          <p class="popover_title">Přidat RAID pole</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" placeholder="např. RAID 5 – data">
+          <p class="popover_input_label">Typ</p>
+          <select class="popover_input" name="typ">
+            <option>Vyberte typ</option>
+            <option>Hardwarový</option>
+            <option>Softwarový</option>
+          </select>
+          <p class="popover_input_label">Úroveň</p>
+          <select class="popover_input" name="uroven">
+            <option>Vyberte úroveň</option>
+            <option>RAID 0</option>
+            <option>RAID 1</option>
+            <option>RAID 5</option>
+            <option>RAID 6</option>
+            <option>RAID 10</option>
+          </select>
+          <p class="popover_input_label">Počet disků</p>
+          <input class="popover_input" type="number" name="pocet_disku" placeholder="např. 2">
+          <p class="popover_input_label">Kapacita (GB)</p>
+          <input class="popover_input" type="number" name="kapacita" placeholder="např. 500">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="pridat_raid">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- okno pro úpravu RAID pole -->
+      <div popover id="upravit_raid" class="popover">
+        <form method="get">
+          <p class="popover_title">Upravit RAID pole</p>
+          <p class="popover_edited_item">RAID 1 – systém</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" placeholder="např. RAID 5 – data" value="RAID 1 – systém">
+          <p class="popover_input_label">Typ</p>
+          <select class="popover_input" name="typ">
+            <option>Vyberte typ</option>
+            <option selected>Hardwarový</option>
+            <option>Softwarový</option>
+          </select>
+          <p class="popover_input_label">Úroveň</p>
+          <select class="popover_input" name="uroven">
+            <option>Vyberte úroveň</option>
+            <option>RAID 0</option>
+            <option selected>RAID 1</option>
+            <option>RAID 5</option>
+            <option>RAID 6</option>
+            <option>RAID 10</option>
+          </select>
+          <p class="popover_input_label">Počet disků</p>
+          <input class="popover_input" type="number" name="pocet_disku" placeholder="např. 2" value="2">
+          <p class="popover_input_label">Kapacita (GB)</p>
+          <input class="popover_input" type="number" name="kapacita" placeholder="např. 500" value="500">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="upravit_raid">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
       </div>
 
     </main>
