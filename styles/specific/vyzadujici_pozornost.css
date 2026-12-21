@@ -13,3 +13,18 @@ předplatného a záruky. */
   margin-left: 25px;
 }
 /* ---------------------------------------------------------------<<<<< */
+
+.header_inside_main {
+  padding-bottom: 0;
+}
+
+.table_card {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-top-width: 0;
+}
+
+.table_title_side_by_side .table_title {
+  padding-bottom: 18px;
+  padding-top: 18px;
+}

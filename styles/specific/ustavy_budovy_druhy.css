@@ -21,3 +21,13 @@ zařízení bude počet zobrazovat vedle názvu a ne mezi názvem a
   color: #6b7280;
 }
 /* ---------------------------------------------------------------<<<<< */
+
+.header_inside_main {
+  padding-bottom: 0;
+}
+
+.table_card {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-top-width: 0;
+}
