@@ -40,42 +40,43 @@
       <a class="sidebar_link" href="vyzadujici_pozornost.html">
         <img src="../icons/vyzadujici_pozornost.svg" alt="">
         <span class="sidebar_text">Vyžadující pozornost</span>
-        <span class="sidebar_item_count_warning">6</span>
+        <span class="sidebar_item_count_warning">8</span>
       </a>
 
       <a class="sidebar_link" href="zarizeni.html">
         <img src="../icons/zarizeni.svg" alt="">
         <span class="sidebar_text">Zařízení</span>
-        <span class="sidebar_item_count">148</span>
+        <span class="sidebar_item_count">4</span>
       </a>
 
       <a class="sidebar_link_current_page" href="site.html">
         <img src="../icons/site.svg" alt="">
         <span class="sidebar_text">Sítě</span>
-        <span class="sidebar_item_count">23</span>
+        <span class="sidebar_item_count">7</span>
       </a>
 
       <a class="sidebar_link" href="dns_domeny.html">
         <img src="../icons/dns_domeny.svg" alt="">
         <span class="sidebar_text">DNS domény</span>
-        <span class="sidebar_item_count">12</span>
+        <span class="sidebar_item_count">6</span>
       </a>
 
       <a class="sidebar_link" href="osoby.html">
         <img src="../icons/osoby.svg" alt="">
         <span class="sidebar_text">Osoby</span>
-        <span class="sidebar_item_count">52</span>
+        <span class="sidebar_item_count">10</span>
       </a>
 
       <a class="sidebar_link" href="ustavy_budovy_druhy.html">
         <img src="../icons/ustavy_budovy_druhy.svg" alt="">
         <span class="sidebar_text">Ústavy, budovy,<br>druhy zařízení</span>
+        <span class="sidebar_item_count">12</span>
       </a>
 
       <a class="sidebar_link" href="uzivatele_role.html">
         <img src="../icons/uzivatele.svg" alt="">
         <span class="sidebar_text">Uživatelé a role</span>
-        <span class="sidebar_item_count">4</span>
+        <span class="sidebar_item_count">8</span>
       </a>
 
       <p class="sidebar_footer">© 2026 FEKT VUT v Brně</p>
@@ -101,9 +102,8 @@
               <th class="number_cell">#</th>
               <th>Název</th>
               <th>VLAN ID</th>
-              <th>IPv4 rozsah</th>
-              <th>IPv6 rozsah</th>
-              <th>Výchozí brána</th>
+              <th>IPv4 adresa/rozsah<br>IPv4 brána</th>
+              <th>IPv6 adresa/rozsah<br>IPv6 brána</th>
               <th>Použití</th>
               <th></th>
             </tr>
@@ -114,9 +114,8 @@
               <td class="number_cell">1</td>
               <td>Učebny – studenti</td>
               <td>110</td>
-              <td class="red_consolas_cell">83.164.42.0/24</td>
-              <td class="red_consolas_cell">2a07:5c1:3e9:12::/64</td>
-              <td class="red_consolas_cell">83.164.42.1</td>
+              <td class="red_consolas_cell">83.164.42.0/24<br>83.164.42.1</td>
+              <td class="red_consolas_cell">2a07:5c1:3e9:12::/64<br>2a07:5c1:3e9:12::1</td>
               <td>Počítače studentů v učebnách</td>
               <td>
                 <div class="buttons_row">
@@ -129,9 +128,8 @@
               <td class="number_cell">2</td>
               <td>Učebny – vyučující</td>
               <td>111</td>
-              <td class="red_consolas_cell">91.207.18.0/26</td>
-              <td class="red_consolas_cell">2a07:5c1:3e9:7b::/64</td>
-              <td class="red_consolas_cell">91.207.18.1</td>
+              <td class="red_consolas_cell">91.207.18.0/26<br>91.207.18.1</td>
+              <td class="red_consolas_cell">2a07:5c1:3e9:7b::/64<br>2a07:5c1:3e9:7b::1</td>
               <td>Počítače vyučujících</td>
               <td>
                 <div class="buttons_row">
@@ -144,9 +142,8 @@
               <td class="number_cell">3</td>
               <td>Servery ÚAMT</td>
               <td>120</td>
-              <td class="red_consolas_cell">62.129.88.0/25</td>
-              <td class="red_consolas_cell">2a07:5c1:3e9:c4::/64</td>
-              <td class="red_consolas_cell">62.129.88.1</td>
+              <td class="red_consolas_cell">62.129.88.0/25<br>62.129.88.1</td>
+              <td class="red_consolas_cell">2a07:5c1:3e9:c4::/64<br>2a07:5c1:3e9:c4::1</td>
               <td>Serverovna SE3.142</td>
               <td>
                 <div class="buttons_row">
@@ -159,9 +156,8 @@
               <td class="number_cell">4</td>
               <td>Správa sítě</td>
               <td>10</td>
-              <td class="red_consolas_cell">10.47.3.0/24</td>
-              <td class="red_consolas_cell">—</td>
-              <td class="red_consolas_cell">10.47.3.1</td>
+              <td class="red_consolas_cell">10.47.3.0/24<br>10.47.3.1</td>
+              <td class="red_consolas_cell">—<br>—</td>
               <td>Správa switchů a AP</td>
               <td>
                 <div class="buttons_row">
@@ -172,37 +168,48 @@
             </tr>
             <tr>
               <td class="number_cell">5</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
+              <td>příklad1</td>
+              <td>214</td>
+              <td class="red_consolas_cell">—<br>—</td>
+              <td class="red_consolas_cell">2a07:5c1:3e9:31::/64<br>2a07:5c1:3e9:31::1</td>
+              <td>příklad1</td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../icons/upravit.svg" alt="Upravit"></a>
+                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                </div>
+              </td>
             </tr>
             <tr>
               <td class="number_cell">6</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
+              <td>příklad2</td>
+              <td>305</td>
+              <td class="red_consolas_cell">185.63.204.0/25<br>185.63.204.1</td>
+              <td class="red_consolas_cell">2a07:5c1:3e9:a8::/64<br>2a07:5c1:3e9:a8::1</td>
+              <td>příklad2</td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../icons/upravit.svg" alt="Upravit"></a>
+                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                </div>
+              </td>
             </tr>
             <tr>
               <td class="number_cell">7</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
-              <td>&nbsp;</td>
+              <td>příklad3</td>
+              <td>412</td>
+              <td class="red_consolas_cell">10.92.16.0/24<br>10.92.16.1</td>
+              <td class="red_consolas_cell">—<br>—</td>
+              <td>příklad3</td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../icons/upravit.svg" alt="Upravit"></a>
+                  <button><img src="../icons/smazat.svg" alt="Smazat"></button>
+                </div>
+              </td>
             </tr>
             <tr>
               <td class="number_cell">8</td>
-              <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
@@ -218,11 +225,9 @@
               <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
-              <td>&nbsp;</td>
             </tr>
             <tr>
               <td class="number_cell">10</td>
-              <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
@@ -238,11 +243,9 @@
               <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
-              <td>&nbsp;</td>
             </tr>
             <tr>
               <td class="number_cell">12</td>
-              <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
@@ -258,11 +261,9 @@
               <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
-              <td>&nbsp;</td>
             </tr>
             <tr>
               <td class="number_cell">14</td>
-              <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
@@ -278,11 +279,9 @@
               <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
-              <td>&nbsp;</td>
             </tr>
             <tr>
               <td class="number_cell">16</td>
-              <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
@@ -298,7 +297,6 @@
               <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
-              <td>&nbsp;</td>
             </tr>
             <tr>
               <td class="number_cell">18</td>
@@ -308,11 +306,9 @@
               <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
-              <td>&nbsp;</td>
             </tr>
             <tr>
               <td class="number_cell">19</td>
-              <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>
               <td>&nbsp;</td>

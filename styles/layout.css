@@ -146,6 +146,47 @@ select {
   font-weight: bold;
 }
 
+/* table_title výše je definovaný pomocí display: flex 
+a justify-content: space-between; tudíž je potřeba vytvořit
+speciální třídu table_item_count, která zajistí, že span 
+určený pro zobrazení počtu evidovaných ústavů, budov a druhů
+zařízení bude počet zobrazovat vedle názvu a ne mezi názvem a 
+červeným tlačítkem přidat */
+/* >>>>>--------------------------------------------------------------- */
+.table_item_count {
+  margin-left: 8px;
+  margin-right: auto;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 10px;
+  background-color: #f3f4f6;
+  font-size: 12px;
+  color: #6b7280;
+}
+/* ---------------------------------------------------------------<<<<< */
+
+
+
+/* totožné co table_item_count výše, jen s bílím textem a 
+červeným pozadím */
+/* >>>>>--------------------------------------------------------------- */
+.table_item_count_warning {
+  font-size: 12px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 10px;
+  background-color: #bc3222;
+  color: white;
+  margin-left: 12px;
+  margin-right: auto;
+}
+/* ---------------------------------------------------------------<<<<< */
+
+
 table {
   border-collapse: collapse;
   font-size: 14px;
@@ -188,7 +229,8 @@ table td {
   line-height: 1.4;
 }
 
-.date_cell {
+.date_cell,
+.phone_cell {
   white-space: nowrap;
 }
 
