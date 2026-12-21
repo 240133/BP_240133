@@ -188,6 +188,10 @@ table td {
   line-height: 1.4;
 }
 
+.date_cell {
+  white-space: nowrap;
+}
+
 /* tlačítka a odkazy v tabulkách (upravit, smazat),
 display: flex vycentruje ikonu uvnitř, box-sizing: border-box
 je kvůli <a>, aby 32px bylo i s rámečkem jako u <button> */
