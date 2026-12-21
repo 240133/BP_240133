@@ -11,7 +11,7 @@ nav {
   border-right-width: 1px;
   border-right-style: solid;
   border-right-color: #e5e7eb;
-
+  background-image: linear-gradient(to bottom, #ffffff, #eaeffb);
 }
 
 .sidebar_description {
