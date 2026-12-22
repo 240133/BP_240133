@@ -1,0 +1,85 @@
+/* vzhled elementů input, select, a, button a formulářů */
+
+/* form je defaultně display: block element. Změníme form na
+display: inline, aby inline-block elementy v něm byly za sebou
+jako slova v textu. display: inline-block by z formu udělal
+"krabičku", která by v případě zalomení vzala všechny elementy s sebou */
+.inline_form {
+  display: inline;
+}
+
+/* jednotný vzhled (input, select, button, a) na všech stránkách.
+display: inline-block je tam kvůli odkazům <a>, ty mají defaultně
+display: inline, takže se jejich padding nahoře a dole nepočítá do
+výšky řádku a <a> by se překrýval s prvky pod ním */
+input,
+select,
+.add_button,
+.save_button,
+.search_button,
+.cancel_button {
+  display: inline-block;
+  text-decoration: none;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 13px;
+  padding-right: 13px;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* aby (input, select, button, a) v actions menu nebyly
+hned u sebe, je jim nastaven margin-right a margin-bottom */
+.actions input,
+.actions select,
+.actions .add_button,
+.actions .save_button,
+.actions .search_button,
+.actions .cancel_button {
+  margin-right: 6px;
+  margin-bottom: 10px;
+}
+
+/* kurzor a hover pro tlačítka (button, a) */
+.add_button,
+.save_button,
+.search_button,
+.cancel_button {
+  cursor: pointer;
+  transition: 0.10s;
+}
+
+.add_button:hover,
+.save_button:hover,
+.search_button:hover,
+.cancel_button:hover {
+  opacity: 0.8;
+}
+
+/* barvy a rámečky pro (input, select, button, a) */
+input,
+select {
+  border-color: #d1d5db;
+  background-color: white;
+}
+
+.add_button,
+.save_button {
+  background-color: #c24638;
+  border-color: #c24638;
+  color: white;
+}
+
+.search_button {
+  background-color: white;
+  border-color: #c24638;
+  color: #c24638;
+}
+
+.cancel_button {
+  background-color: white;
+  border-color: #d1d5db;
+  color: #374151;
+}

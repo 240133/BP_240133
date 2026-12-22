@@ -4,23 +4,26 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Screen | Systém pro evidenci zařízení,
-    sítí a DNS domén</title>
-    <style></style>
-    <link rel="stylesheet" href="styles/general.css">
-    <link rel="stylesheet" href="styles/index/index.css">
-    <link rel="stylesheet" href="styles/index/index_layout.css">
+    <title>Přihlášení | Evidence zařízení, sítí a DNS domén</title>
+    <link rel="stylesheet" href="styles/global/general.css">
+    <link rel="stylesheet" href="styles/global/header.css">
+    <link rel="stylesheet" href="styles/specific/index.css">
   </head>
 
   <body>
 
+    <!-- záhlaví společné pro všechny stránky, styly v styles/global/header.css -->
     <header>
-      <img src="pictures/vut_logo.svg" alt="Logo VUT v Brně">
+      <div class="left_section">
+        <img src="pictures/vut_logo.svg" alt="Logo VUT v Brně">
+      </div>
     </header>
 
+    <!-- hlavní obsah přihlašovací stránky stránky, styly v styles/specific/index.css -->
     <main class="main_container">
       <h1>Systém pro evidenci zařízení, <br>sítí a DNS domén</h1>
-      <form class="login_container" action="html/vyzadujici_pozornost.html">
+      <!-- přihlašovací formulář, styly v styles/specific/index.css -->
+      <form class="login_container" action="html/attention.html">
         <p>Přihlášení</p>
         <input type="text" placeholder="Uživatelské jméno">
         <input type="password" placeholder="Heslo">
@@ -28,10 +31,11 @@
       </form>
     </main>
 
+
+    <!-- zápatí přihlašovací stránky, styly v styles/specific/index.css -->
     <footer>
       <p>© 2026 FEKT VUT v Brně | Bakalářská práce | Dominik&nbsp;Baričák</p>
     </footer>
-
 
   </body>
 

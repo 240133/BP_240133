@@ -1,0 +1,175 @@
+/* vzhled tabulek a dat v nich */
+
+/* karta (kontejner) s tabulkou. U položek (zařízení, sítě,
+DNS domény, osoby, uživatelé) je jedna karta, u ostatních položek
+jsou dvě nebo tři karty vedle sebe. Rozložení více karet vedle sebe
+je v layout.css */
+.table_card {
+  background-color: white;
+  border-radius: 15px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e5e7eb;
+  /* overflow: auto; --- jelikož je tabulka v divu table_card,
+    který má border-radius, tabulka by přesahovala ven a nebyly
+    by oblé okraje. Pomocí overflow: auto se přesahující
+    části skryjí a okraje zůstanou oblé. */
+  overflow: auto;
+  scrollbar-width: thin;
+}
+
+/* nadpis tabulky nad kartou (mimo table_card), použitý v záhlaví
+obsahu na stránkách attention a departments_buildings_types */
+.table_title_outside {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: bold;
+  padding-left: 17px;
+  padding-right: 12px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  background-color: white;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e5e7eb;
+  border-bottom-width: 0;
+}
+
+/* nadpis tabulky uvnitř karty table_card, použitý na stránkách
+add_device a device_detail */
+.table_title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  padding-right: 16px;
+  padding-left: 16px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* nadpisy tabulek mají display: flex a justify-content: space-between,
+tudíž je potřeba speciální třída table_item_count, která zajistí,
+že počet záznamů bude hned vedle názvu a ne uprostřed mezi názvem
+a ikonou nebo tlačítkem vpravo */
+.table_item_count {
+  margin-left: 12px;
+  margin-right: auto;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 10px;
+  background-color: #f3f4f6;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* totožné co table_item_count výše, jen s bílým textem a
+červeným pozadím */
+.table_item_count_warning {
+  font-size: 12px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 10px;
+  background-color: #bc3222;
+  color: white;
+  margin-left: 12px;
+  margin-right: auto;
+}
+
+/* styly pro vzhled tabulky */
+table {
+  border-collapse: collapse;
+  font-size: 14px;
+  width: 100%;
+}
+
+table th {
+  text-align: left;
+  color: #6b7280;
+  background-color: #f9fafb;
+}
+
+table th,
+table td {
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #e5e7eb;
+  padding: 12px;
+}
+
+/* styly pro jednotlivé buňky v tabulce, např. pro IP adresy
+se používá třída .red_consolas_cell pro vizuální oddělení */
+.number_cell {
+  width: 15px;
+  font-size: 13px;
+  color: #9ca3af;
+  text-align: right;
+}
+
+.gray_smaller_cell {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.black_consolas_cell {
+  font-family: Consolas, "Courier New", monospace;
+}
+
+.red_consolas_cell {
+  font-family: Consolas, "Courier New", monospace;
+  color: #690e1c;
+  line-height: 1.4;
+}
+
+.date_cell,
+.phone_cell {
+  white-space: nowrap;
+}
+
+/* tlačítka a odkazy v tabulkách (upravit, smazat),
+display: flex vycentruje ikonu uvnitř, box-sizing: border-box
+je kvůli <a>, aby 32px bylo i s rámečkem jako u <button> */
+table button,
+table a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 32px;
+  height: 32px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e5e7eb;
+  border-radius: 8px;
+  background-color: white;
+  cursor: pointer;
+}
+
+/* elementy v tabulce (a, button) mají výše display: flex
+kvůli vycentrování ikony, tudíž by byly pod sebou jako bloky.
+Proto jsou obalené do divu buttons_row, který je pomocí
+display: flex dá vedle sebe */
+.buttons_row {
+  display: flex;
+  justify-content: flex-end;
+  column-gap: 4px;
+}
+
+table button:hover,
+table a:hover {
+  background-color: #f3f4f6;
+}
+
+table img {
+  height: 16px;
+  vertical-align: middle;
+}

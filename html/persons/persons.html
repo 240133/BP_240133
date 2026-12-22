@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osoby | Evidence zařízení, sítí a DNS domén</title>
+    <link rel="stylesheet" href="../../styles/global/general.css">
+    <link rel="stylesheet" href="../../styles/global/header.css">
+    <link rel="stylesheet" href="../../styles/global/sidebar.css">
+    <link rel="stylesheet" href="../../styles/global/layout.css">
+    <link rel="stylesheet" href="../../styles/components/controls.css">
+    <link rel="stylesheet" href="../../styles/components/tables.css">
+    <link rel="stylesheet" href="../../styles/components/cards.css">
+    <link rel="stylesheet" href="../../styles/components/tags.css">
+    <link rel="stylesheet" href="../../styles/components/popover.css">
+  </head>
+
+  <body>
+
+    <!-- záhlaví společné pro všechny stránky, styly v styles/global/header.css -->
+    <header>
+      <div class="left_section">
+        <img src="../../pictures/vut_logo.svg" alt="Logo VUT v Brně">
+      </div>
+
+      <div class="middle_section">
+        <p>Evidence zařízení, sítí a DNS domén</p>
+      </div>
+
+      <div class="right_section">
+        <div class="current_user">
+          <p class="current_user_name">Dominik Baričák</p>
+          <p class="current_user_role">Administrátor</p>
+        </div>
+        <a class="logout_button" href="../../index.html">
+          <img src="../../icons/logout.svg" alt="">
+          <p>Odhlásit</p>
+        </a>
+      </div>
+    </header>
+
+    <!-- boční panel společný pro všechny stránky, styly v styles/global/sidebar.css -->
+    <nav>
+      <span class="sidebar_description">Evidence</span>
+
+      <a class="sidebar_link" href="../attention.html">
+        <img src="../../icons/attention.svg" alt="">
+        <span class="sidebar_text">Vyžadující pozornost</span>
+        <span class="sidebar_item_count_warning">8</span>
+      </a>
+
+      <a class="sidebar_link" href="../devices/devices.html">
+        <img src="../../icons/devices.svg" alt="">
+        <span class="sidebar_text">Zařízení</span>
+        <span class="sidebar_item_count">4</span>
+      </a>
+
+      <a class="sidebar_link" href="../networks/networks.html">
+        <img src="../../icons/networks.svg" alt="">
+        <span class="sidebar_text">Sítě</span>
+        <span class="sidebar_item_count">7</span>
+      </a>
+
+      <a class="sidebar_link" href="../domains/domains.html">
+        <img src="../../icons/domains.svg" alt="">
+        <span class="sidebar_text">DNS domény</span>
+        <span class="sidebar_item_count">6</span>
+      </a>
+
+      <a class="sidebar_link_current_page" href="persons.html">
+        <img src="../../icons/persons.svg" alt="">
+        <span class="sidebar_text">Osoby</span>
+        <span class="sidebar_item_count">10</span>
+      </a>
+
+      <a class="sidebar_link" href="../departments_buildings_types.html">
+        <img src="../../icons/departments_buildings_types.svg" alt="">
+        <span class="sidebar_text">Ústavy, budovy,<br>druhy zařízení</span>
+        <span class="sidebar_item_count">12</span>
+      </a>
+
+      <a class="sidebar_link" href="../users/users.html">
+        <img src="../../icons/users.svg" alt="">
+        <span class="sidebar_text">Uživatelé a role</span>
+        <span class="sidebar_item_count">8</span>
+      </a>
+
+      <p class="sidebar_footer">© 2026 FEKT VUT v Brně</p>
+    </nav>
+
+    <!-- hlavní obsah stránky, styly v styles/global/layout.css -->
+    <main>
+      <!-- záhlaví obsahu s nadpisem a actions (sekce s tlačítky a vyhledáváním),
+      při posouvání zůstává na místě, styly v styles/global/layout.css -->
+      <div class="header_inside_main">
+        <h1>Osoby</h1>
+
+        <!-- actions (sekce s tlačítky a vyhledáváním), styly v styles/components/controls.css -->
+        <div class="actions">
+          <a href="add_person.html" class="add_button">Přidat osobu</a>
+          <form class="inline_form">
+            <input type="text" placeholder="Hledat">
+
+            <select>
+              <option>Všechny ústavy</option>
+              <option>Ústav automatizace a měřicí techniky</option>
+              <option>Ústav telekomunikací</option>
+              <option>Ústav elektroenergetiky</option>
+            </select>
+
+            <select>
+              <option>Všechny osoby</option>
+              <option>Zodpovídá za zařízení</option>
+              <option>Kontakt u domény</option>
+              <option>Bez zařízení a domén</option>
+            </select>
+
+            <button class="search_button">Hledat</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- tabulka osob, styly v styles/components/tables.css -->
+      <div class="table_card">
+        <table>
+          <thead>
+            <tr>
+              <th class="number_cell">#</th>
+              <th>Jméno</th>
+              <th>Příjmení</th>
+              <th>Telefon</th>
+              <th>E-mail</th>
+              <th>Ústav</th>
+              <th>Zařízení</th>
+              <th>Domény</th>
+              <th></th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td class="number_cell">1</td>
+              <td>Jan</td>
+              <td>Novák</td>
+              <td class="phone_cell">+420 123 321 001</td>
+              <td>priklad1@vutbr.cz</td>
+              <td>Ústav automatizace a měřicí techniky</td>
+              <td>12</td>
+              <td>4</td>
+              <td>
+                <div class="buttons_row">
+                  <a href="edit_person.html"><img src="../../icons/edit.svg" alt="Upravit"></a>
+                  <button><img src="../../icons/delete.svg" alt="Smazat"></button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="number_cell">2</td>
+              <td>Petr</td>
+              <td>Svoboda</td>
+              <td class="phone_cell">+420 123 321 002</td>
+              <td>priklad2@vutbr.cz</td>
+              <td>Ústav telekomunikací</td>
+              <td>27</td>
+              <td>3</td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../../icons/edit.svg" alt="Upravit"></a>
+                  <button><img src="../../icons/delete.svg" alt="Smazat"></button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="number_cell">3</td>
+              <td>Eva</td>
+              <td>Dvořáková</td>
+              <td class="phone_cell">+420 123 321 003</td>
+              <td>priklad3@vutbr.cz</td>
+              <td>Ústav elektroenergetiky</td>
+              <td>8</td>
+              <td>1</td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../../icons/edit.svg" alt="Upravit"></a>
+                  <button><img src="../../icons/delete.svg" alt="Smazat"></button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="number_cell">4</td>
+              <td>Tomáš</td>
+              <td>Černý</td>
+              <td>—</td>
+              <td>priklad4@vutbr.cz</td>
+              <td>—</td>
+              <td>0</td>
+              <td>0</td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../../icons/edit.svg" alt="Upravit"></a>
+                  <button><img src="../../icons/delete.svg" alt="Smazat"></button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="number_cell">5</td>
+              <td>Šimon</td>
+              <td>Jedlička</td>
+              <td class="phone_cell">+420 123 321 004</td>
+              <td>priklad5@vutbr.cz</td>
+              <td>Ústav telekomunikací</td>
+              <td>5</td>
+              <td>1</td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../../icons/edit.svg" alt="Upravit"></a>
+                  <button><img src="../../icons/delete.svg" alt="Smazat"></button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="number_cell">6</td>
+              <td>Eva</td>
+              <td>Malá</td>
+              <td class="phone_cell">+420 123 321 005</td>
+              <td>priklad6@vutbr.cz</td>
+              <td>Ústav elektroenergetiky</td>
+              <td>9</td>
+              <td>1</td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../../icons/edit.svg" alt="Upravit"></a>
+                  <button><img src="../../icons/delete.svg" alt="Smazat"></button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="number_cell">7</td>
+              <td>Martin</td>
+              <td>Kolář</td>
+              <td class="phone_cell">+420 123 321 006</td>
+              <td>priklad7@vutbr.cz</td>
+              <td>Ústav automatizace a měřicí techniky</td>
+              <td>3</td>
+              <td>0</td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../../icons/edit.svg" alt="Upravit"></a>
+                  <button><img src="../../icons/delete.svg" alt="Smazat"></button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="number_cell">8</td>
+              <td>Lucie</td>
+              <td>Horáková</td>
+              <td class="phone_cell">+420 123 321 007</td>
+              <td>priklad8@vutbr.cz</td>
+              <td>Ústav mikroelektroniky</td>
+              <td>7</td>
+              <td>0</td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../../icons/edit.svg" alt="Upravit"></a>
+                  <button><img src="../../icons/delete.svg" alt="Smazat"></button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="number_cell">9</td>
+              <td>Jakub</td>
+              <td>Procházka</td>
+              <td class="phone_cell">+420 123 321 008</td>
+              <td>priklad9@vutbr.cz</td>
+              <td>Ústav radioelektroniky</td>
+              <td>2</td>
+              <td>0</td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../../icons/edit.svg" alt="Upravit"></a>
+                  <button><img src="../../icons/delete.svg" alt="Smazat"></button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="number_cell">10</td>
+              <td>Kateřina</td>
+              <td>Veselá</td>
+              <td class="phone_cell">+420 123 321 009</td>
+              <td>priklad10@vutbr.cz</td>
+              <td>Ústav biomedicínského inženýrství</td>
+              <td>0</td>
+              <td>0</td>
+              <td>
+                <div class="buttons_row">
+                  <a href=""><img src="../../icons/edit.svg" alt="Upravit"></a>
+                  <button><img src="../../icons/delete.svg" alt="Smazat"></button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="number_cell">11</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td class="number_cell">12</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td class="number_cell">13</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td class="number_cell">14</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td class="number_cell">15</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td class="number_cell">16</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td class="number_cell">17</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td class="number_cell">18</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td class="number_cell">19</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+  </body>
+
+</html>

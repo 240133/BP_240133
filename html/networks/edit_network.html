@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upravit síť | Evidence zařízení, sítí a DNS domén</title>
+    <link rel="stylesheet" href="../../styles/global/general.css">
+    <link rel="stylesheet" href="../../styles/global/header.css">
+    <link rel="stylesheet" href="../../styles/global/sidebar.css">
+    <link rel="stylesheet" href="../../styles/global/layout.css">
+    <link rel="stylesheet" href="../../styles/components/controls.css">
+    <link rel="stylesheet" href="../../styles/components/tables.css">
+    <link rel="stylesheet" href="../../styles/components/cards.css">
+    <link rel="stylesheet" href="../../styles/components/tags.css">
+    <link rel="stylesheet" href="../../styles/components/popover.css">
+  </head>
+
+  <body>
+
+    <!-- záhlaví společné pro všechny stránky, styly v styles/global/header.css -->
+    <header>
+      <div class="left_section">
+        <img src="../../pictures/vut_logo.svg" alt="Logo VUT v Brně">
+      </div>
+
+      <div class="middle_section">
+        <p>Evidence zařízení, sítí a DNS domén</p>
+      </div>
+
+      <div class="right_section">
+        <div class="current_user">
+          <p class="current_user_name">Dominik Baričák</p>
+          <p class="current_user_role">Administrátor</p>
+        </div>
+        <a class="logout_button" href="../../index.html">
+          <img src="../../icons/logout.svg" alt="">
+          <p>Odhlásit</p>
+        </a>
+      </div>
+    </header>
+
+    <!-- boční panel společný pro všechny stránky, styly v styles/global/sidebar.css -->
+    <nav>
+      <span class="sidebar_description">Evidence</span>
+
+      <a class="sidebar_link" href="../attention.html">
+        <img src="../../icons/attention.svg" alt="">
+        <span class="sidebar_text">Vyžadující pozornost</span>
+        <span class="sidebar_item_count_warning">8</span>
+      </a>
+
+      <a class="sidebar_link" href="../devices/devices.html">
+        <img src="../../icons/devices.svg" alt="">
+        <span class="sidebar_text">Zařízení</span>
+        <span class="sidebar_item_count">4</span>
+      </a>
+
+      <a class="sidebar_link_current_page" href="networks.html">
+        <img src="../../icons/networks.svg" alt="">
+        <span class="sidebar_text">Sítě</span>
+        <span class="sidebar_item_count">7</span>
+      </a>
+
+      <a class="sidebar_link" href="../domains/domains.html">
+        <img src="../../icons/domains.svg" alt="">
+        <span class="sidebar_text">DNS domény</span>
+        <span class="sidebar_item_count">6</span>
+      </a>
+
+      <a class="sidebar_link" href="../persons/persons.html">
+        <img src="../../icons/persons.svg" alt="">
+        <span class="sidebar_text">Osoby</span>
+        <span class="sidebar_item_count">10</span>
+      </a>
+
+      <a class="sidebar_link" href="../departments_buildings_types.html">
+        <img src="../../icons/departments_buildings_types.svg" alt="">
+        <span class="sidebar_text">Ústavy, budovy,<br>druhy zařízení</span>
+        <span class="sidebar_item_count">12</span>
+      </a>
+
+      <a class="sidebar_link" href="../users/users.html">
+        <img src="../../icons/users.svg" alt="">
+        <span class="sidebar_text">Uživatelé a role</span>
+        <span class="sidebar_item_count">8</span>
+      </a>
+
+      <p class="sidebar_footer">© 2026 FEKT VUT v Brně</p>
+    </nav>
+
+    <!-- hlavní obsah stránky, styly v styles/global/layout.css -->
+    <main>
+
+      <!-- záhlaví obsahu s nadpisem a actions (sekce s tlačítky a vyhledáváním),
+      při posouvání zůstává na místě, styly v styles/global/layout.css -->
+      <div class="header_inside_main">
+        <h1>Upravit síť</h1>
+        <!-- actions (sekce s tlačítky a vyhledáváním), styly v styles/components/controls.css -->
+        <div class="actions">
+          <a href="networks.html" class="cancel_button">Zrušit</a>
+          <a href="networks.html" class="save_button">Uložit</a>
+        </div>
+      </div>
+
+      <!-- karty vedle sebe, rozložení v styles/global/layout.css,
+      vzhled karet v styles/components/cards.css -->
+      <div class="cards_side_by_side">
+
+        <div class="card">
+          <div class="card_title">
+            <span>Údaje o síti</span>
+          </div>
+
+          <div class="card_row">
+            <span>Název</span>
+            <input type="text" value="Učebny – studenti">
+          </div>
+
+          <div class="card_row">
+            <span>VLAN ID</span>
+            <input type="text" value="110">
+          </div>
+
+          <div class="card_row">
+            <span>Použití</span>
+            <input type="text" value="Počítače studentů v učebnách">
+          </div>
+
+          <div class="card_row">
+            <span>IPv4 adresa/rozsah</span>
+            <input type="text" value="83.164.42.0/24">
+          </div>
+
+          <div class="card_row">
+            <span>IPv6 adresa/rozsah</span>
+            <input type="text" value="2a07:5c1:3e9:12::/64">
+          </div>
+
+          <div class="card_row">
+            <span>IPv4 brána</span>
+            <input type="text" value="83.164.42.1">
+          </div>
+
+          <div class="card_row">
+            <span>IPv6 brána</span>
+            <input type="text" value="2a07:5c1:3e9:12::1">
+          </div>
+        </div>
+
+        <!-- prázdné neviditelné karty, aby viditelné karty nebyly přes celou šířku, styly v styles/global/layout.css -->
+        <div class="empty_invisible_card"></div>
+        <div class="empty_invisible_card"></div>
+      </div>
+
+    </main>
+
+  </body>
+
+</html>

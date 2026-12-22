@@ -1,0 +1,73 @@
+/* vzhled karet a jejich obsahu (formuláře přidat a upravit, detail zařízení) */
+
+/* karta (kontejner) pro související údaje. Na stránce přidat zařízení
+jsou tři karty vedle sebe, na ostatních stránkách přidat a upravit
+je jedna karta. Rozložení více karet vedle sebe je v layout.css */
+.card {
+  padding: 24px;
+  background-color: white;
+  border-radius: 15px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e5e7eb;
+}
+
+/* prázdná neviditelná karta bez obsahu a pozadí. Slouží jen k vyplnění 
+místa vedle viditelných karet, aby nebyly přes celou šířku. Padding je 
+stejný jako u .card, aby měly všechny karty v řádku stejnou šířku.
+Rozložení více neviditelných karet vedle sebe je v layout.css. */
+.empty_invisible_card {
+  padding: 24px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: transparent;
+}
+
+/* nadpis karty, případné tlačítko (např. upravit) je díky
+space-between zarovnané vpravo */
+.card_title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* jeden řádek karty s popiskem a hodnotou nebo vstupním polem */
+.card_row {
+  display: flex;
+  align-items: center;
+  color: black;
+  font-size: 14px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+/* popisek má pevnou šířku a nezmenšuje se (flex-shrink: 0),
+takže hodnoty ve všech řádcích začínají pod sebou */
+.card_row span {
+  width: 170px;
+  flex-shrink: 0;
+}
+
+/* vstupní pole zabere zbytek řádku, nejvýš ale 300px */
+.card_row input,
+.card_row select {
+  flex: 1;
+  /* v případě inputu pod svůj obsah */
+  /* width: 0;
+  min-width: 40px; */
+  max-width: 300px;
+  box-sizing: border-box;
+  height: 34px;
+  padding-right: 10px;
+  padding-left: 10px;
+  padding-top: 1px;
+  padding-bottom: 1px;
+  border-radius: 8px;
+  border-color: #ccc;
+  border-width: 1px;
+  border-style: solid;
+  font-size: 14px;
+}

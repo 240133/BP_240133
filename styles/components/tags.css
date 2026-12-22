@@ -1,0 +1,37 @@
+/* barevné štítky vyskytující se u položek vyžadujících pozornost - domény
+s blížícím se koncem předplatného a zařízení s končící zárukou. Dále jsou
+použity u položky DNS domény pro stav předplatného a u položky uživatelé
+a role pro zvýraznění konkrétní role uživatele */
+
+/* společný tvar všech štítků */
+.green_tag,
+.yellow_tag,
+.red_tag {
+  padding-top: 3px;
+  padding-bottom: 3px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* zelený štítek */
+.green_tag {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+/* žlutý štítek */
+.yellow_tag {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+/* červený štítek */
+.red_tag {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+

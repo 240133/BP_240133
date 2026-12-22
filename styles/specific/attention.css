@@ -1,0 +1,29 @@
+/* vlastnosti specifické pro attention.html */
+
+
+/* V tables.css je table_title_outside definovaný pomocí display: flex
+a justify-content: space-between. Této třídy se využívá i zde,
+jen je třeba ikonu zmenšit na 20px a posunout dál od pravého
+okraje karty, aby byla zarovnaná nad ikonami pro úpravu konce
+předplatného a záruky. */
+.table_title_outside img {
+  height: 20px;
+  margin-right: 5px;
+  margin-left: 25px;
+}
+
+/* spojení nadpisů tabulek s tabulkami pod nimi */
+.header_inside_main {
+  padding-bottom: 0;
+}
+
+.table_card {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-top-width: 0;
+}
+
+.table_title_outside {
+  padding-bottom: 18px;
+  padding-top: 18px;
+}

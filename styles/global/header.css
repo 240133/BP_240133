@@ -1,0 +1,126 @@
+/* záhlaví společné pro všechny stránky */
+
+/* záhlaví je pevně nahoře přes celou šířku stránky (position: fixed).
+Obsah pod ním je odsazený pomocí padding-top u body v layout.css a index.css */
+header {
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  box-sizing: border-box;
+  height: 80px;
+  background-color: #ffffff;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #e5e7eb;
+}
+
+/* levá část záhlaví s logem VUT */
+.left_section {
+  display: flex;
+  flex: 0.2;
+  align-items: center;
+  height: 80px;
+  padding-left: 10px;
+  padding-right: 25px;
+}
+
+.left_section img {
+  height: 60px;
+}
+
+/* prostřední část záhlaví s názvem. Díky flex: 1 zabere všechno
+volné místo mezi levou a pravou částí (ty mají flex: 0.2) */
+.middle_section {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+  min-width: 0;
+}
+
+.middle_section p {
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* pravá část záhlaví s přihlášeným uživatelem, jeho rolí
+a tlačítkem pro odhlášení */
+.right_section {
+  display: flex;
+  justify-content: flex-end;
+  column-gap: 20px;
+  flex: 0.2;
+  align-items: center;
+  height: 80px;
+  padding-left: 25px;
+  padding-right: 25px;
+}
+
+.right_section .current_user {
+  text-align: right;
+}
+
+.right_section .current_user_name {
+  font-weight: bold;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.right_section .current_user_role {
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+.right_section .logout_button {
+  display: flex;
+  align-items: center;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #e5e7eb;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #333;
+  text-decoration: none;
+  transition: background-color 0.15s;
+}
+
+.right_section .logout_button:hover {
+  background-color: #f3f4f6;
+}
+
+.right_section .logout_button img {
+  height: 18px;
+}
+
+.right_section .logout_button p {
+  margin-left: 5px;
+}
+
+/* na úzké obrazovce se název skryje */
+@media (max-width: 660px) {
+  .middle_section p {
+    display: none;
+  }
+}
+
+/* zobrazení pozadí v případě úprav */
+/* .left_section {
+  background-color: lightblue;
+}
+
+.middle_section {
+  background-color: lightgreen;
+}
+
+.right_section {
+  background-color: lightcyan;
+} */

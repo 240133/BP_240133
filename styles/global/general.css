@@ -1,0 +1,11 @@
+/* obecné vlastnosti společné pro všechny stránky */
+
+/* písmo Arial pro všechny prvky na stránce */
+* {
+  font-family: Arial;
+}
+
+/* odstraní výchozí okraje, které prohlížeč přidává odstavcům <p> */
+p {
+  margin: 0;
+}

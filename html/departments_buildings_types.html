@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ústavy, budovy, druhy zařízení | Evidence zařízení, sítí a DNS domén</title>
+    <link rel="stylesheet" href="../styles/global/general.css">
+    <link rel="stylesheet" href="../styles/global/header.css">
+    <link rel="stylesheet" href="../styles/global/sidebar.css">
+    <link rel="stylesheet" href="../styles/global/layout.css">
+    <link rel="stylesheet" href="../styles/components/controls.css">
+    <link rel="stylesheet" href="../styles/components/tables.css">
+    <link rel="stylesheet" href="../styles/components/cards.css">
+    <link rel="stylesheet" href="../styles/components/tags.css">
+    <link rel="stylesheet" href="../styles/components/popover.css">
+    <link rel="stylesheet" href="../styles/specific/departments_buildings_types.css">
+  </head>
+
+  <body>
+
+    <!-- záhlaví společné pro všechny stránky, styly v styles/global/header.css -->
+    <header>
+      <div class="left_section">
+        <img src="../pictures/vut_logo.svg" alt="Logo VUT v Brně">
+      </div>
+
+      <div class="middle_section">
+        <p>Evidence zařízení, sítí a DNS domén</p>
+      </div>
+
+      <div class="right_section">
+        <div class="current_user">
+          <p class="current_user_name">Dominik Baričák</p>
+          <p class="current_user_role">Administrátor</p>
+        </div>
+        <a class="logout_button" href="../index.html">
+          <img src="../icons/logout.svg" alt="">
+          <p>Odhlásit</p>
+        </a>
+      </div>
+    </header>
+
+    <!-- boční panel společný pro všechny stránky, styly v styles/global/sidebar.css -->
+    <nav>
+      <span class="sidebar_description">Evidence</span>
+
+      <a class="sidebar_link" href="attention.html">
+        <img src="../icons/attention.svg" alt="">
+        <span class="sidebar_text">Vyžadující pozornost</span>
+        <span class="sidebar_item_count_warning">8</span>
+      </a>
+
+      <a class="sidebar_link" href="devices/devices.html">
+        <img src="../icons/devices.svg" alt="">
+        <span class="sidebar_text">Zařízení</span>
+        <span class="sidebar_item_count">4</span>
+      </a>
+
+      <a class="sidebar_link" href="networks/networks.html">
+        <img src="../icons/networks.svg" alt="">
+        <span class="sidebar_text">Sítě</span>
+        <span class="sidebar_item_count">7</span>
+      </a>
+
+      <a class="sidebar_link" href="domains/domains.html">
+        <img src="../icons/domains.svg" alt="">
+        <span class="sidebar_text">DNS domény</span>
+        <span class="sidebar_item_count">6</span>
+      </a>
+
+      <a class="sidebar_link" href="persons/persons.html">
+        <img src="../icons/persons.svg" alt="">
+        <span class="sidebar_text">Osoby</span>
+        <span class="sidebar_item_count">10</span>
+      </a>
+
+      <a class="sidebar_link_current_page" href="departments_buildings_types.html">
+        <img src="../icons/departments_buildings_types.svg" alt="">
+        <span class="sidebar_text">Ústavy, budovy,<br>druhy zařízení</span>
+        <span class="sidebar_item_count">12</span>
+      </a>
+
+      <a class="sidebar_link" href="users/users.html">
+        <img src="../icons/users.svg" alt="">
+        <span class="sidebar_text">Uživatelé a role</span>
+        <span class="sidebar_item_count">8</span>
+      </a>
+
+      <p class="sidebar_footer">© 2026 FEKT VUT v Brně</p>
+    </nav>
+
+    <!-- hlavní obsah stránky, styly v styles/global/layout.css -->
+    <main>
+      <!-- záhlaví obsahu s nadpisem a nadpisy tabulek,
+      při posouvání zůstává na místě, styly v styles/global/layout.css -->
+      <div class="header_inside_main">
+        <h1>Ústavy, budovy, druhy zařízení</h1>
+        <!-- nadpisy tabulek vedle sebe, rozložení v styles/global/layout.css,
+        vzhled nadpisů v styles/components/tables.css -->
+        <div class="table_title_side_by_side">
+          <div class="table_title_outside">
+            <span>Ústavy</span>
+            <span class="table_item_count">4</span>
+            <button class="add_button" popovertarget="pridat_ustav">Přidat</button>
+          </div>
+          <div class="table_title_outside">
+            <span>Budovy</span>
+            <span class="table_item_count">4</span>
+            <button class="add_button" popovertarget="pridat_budovu">Přidat</button>
+          </div>
+          <div class="table_title_outside">
+            <span>Druhy zařízení</span>
+            <span class="table_item_count">4</span>
+            <button class="add_button" popovertarget="pridat_druh">Přidat</button>
+          </div>
+        </div>
+      </div>
+
+
+
+
+      <!-- tabulky vedle sebe, rozložení v styles/global/layout.css,
+      vzhled tabulek v styles/components/tables.css -->
+      <div class="cards_side_by_side">
+
+        <!-- tabulka ústavů -->
+        <div class="table_card">
+          <table>
+            <thead>
+              <tr>
+                <th class="number_cell">#</th>
+                <th>Název</th>
+                <th>Zařízení</th>
+                <th>Osoby</th>
+                <th>Domény</th>
+                <th></th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td class="number_cell">1</td>
+                <td>Ústav automatizace a měřicí techniky</td>
+                <td>64</td>
+                <td>21</td>
+                <td>14</td>
+                <td>
+                  <div class="buttons_row">
+                    <button popovertarget="upravit_ustav"><img src="../icons/edit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/delete.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">2</td>
+                <td>Ústav telekomunikací</td>
+                <td>41</td>
+                <td>15</td>
+                <td>9</td>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/edit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/delete.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">3</td>
+                <td>Ústav elektroenergetiky</td>
+                <td>29</td>
+                <td>10</td>
+                <td>6</td>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/edit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/delete.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">4</td>
+                <td>Ústav mikroelektroniky</td>
+                <td>14</td>
+                <td>6</td>
+                <td>8</td>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/edit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/delete.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">5</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">6</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">7</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">8</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">9</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">10</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">11</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">12</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">13</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">14</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">15</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">16</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">17</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">18</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">19</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- tabulka budov -->
+        <div class="table_card">
+          <table>
+            <thead>
+              <tr>
+                <th class="number_cell">#</th>
+                <th>Název</th>
+                <th>Zařízení</th>
+                <th></th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td class="number_cell">1</td>
+                <td>T12</td>
+                <td>97</td>
+                <td>
+                  <div class="buttons_row">
+                    <button popovertarget="upravit_budovu"><img src="../icons/edit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/delete.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">2</td>
+                <td>T8</td>
+                <td>21</td>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/edit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/delete.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">3</td>
+                <td>T10</td>
+                <td>14</td>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/edit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/delete.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">4</td>
+                <td>priklad1</td>
+                <td>38</td>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/edit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/delete.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">5</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">6</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">7</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">8</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">9</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">10</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">11</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">12</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">13</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">14</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">15</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">16</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">17</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">18</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">19</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- tabulka druhů zařízení -->
+        <div class="table_card">
+          <table>
+            <thead>
+              <tr>
+                <th class="number_cell">#</th>
+                <th>Název</th>
+                <th>Zařízení</th>
+                <th></th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td class="number_cell">1</td>
+                <td>Server</td>
+                <td>12</td>
+                <td>
+                  <div class="buttons_row">
+                    <button popovertarget="upravit_druh"><img src="../icons/edit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/delete.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">2</td>
+                <td>Switch</td>
+                <td>45</td>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/edit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/delete.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">3</td>
+                <td>Router</td>
+                <td>20</td>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/edit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/delete.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">4</td>
+                <td>Access point</td>
+                <td>6</td>
+                <td>
+                  <div class="buttons_row">
+                    <button><img src="../icons/edit.svg" alt="Upravit"></button>
+                    <button><img src="../icons/delete.svg" alt="Smazat"></button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="number_cell">5</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">6</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">7</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">8</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">9</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">10</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">11</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">12</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">13</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">14</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">15</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">16</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">17</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">18</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td class="number_cell">19</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- popover okno pro přidání (ústavy), styly v styles/components/popover.css -->
+      <div popover id="pridat_ustav" class="popover">
+        <form method="get">
+          <p class="popover_title">Přidat ústav</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev"
+            placeholder="např. Ústav automatizace a měřicí techniky">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="pridat_ustav">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- popover okno pro úpravu (ústavy), styly v styles/components/popover.css -->
+      <div popover id="upravit_ustav" class="popover">
+        <form method="get">
+          <p class="popover_title">Upravit ústav</p>
+          <p class="popover_edited_item">Ústav automatizace a měřicí techniky</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" value="Ústav automatizace a měřicí techniky">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="upravit_ustav">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- popover okno pro přidání (budovy), styly v styles/components/popover.css -->
+      <div popover id="pridat_budovu" class="popover">
+        <form method="get">
+          <p class="popover_title">Přidat budovu</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" placeholder="např. T12">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="pridat_budovu">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- popover okno pro úpravu (budovy), styly v styles/components/popover.css -->
+      <div popover id="upravit_budovu" class="popover">
+        <form method="get">
+          <p class="popover_title">Upravit budovu</p>
+          <p class="popover_edited_item">T12</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" value="T12">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="upravit_budovu">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- popover okno pro přidání (druhy zařízení), styly v styles/components/popover.css -->
+      <div popover id="pridat_druh" class="popover">
+        <form method="get">
+          <p class="popover_title">Přidat druh zařízení</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" placeholder="např. Server">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="pridat_druh">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- popover okno pro úpravu (druhy zařízení), styly v styles/components/popover.css -->
+      <div popover id="upravit_druh" class="popover">
+        <form method="get">
+          <p class="popover_title">Upravit druh zařízení</p>
+          <p class="popover_edited_item">Server</p>
+          <p class="popover_input_label">Název</p>
+          <input class="popover_input" type="text" name="nazev" value="Server">
+          <div class="actions">
+            <button type="button" class="cancel_button" popovertarget="upravit_druh">Zrušit</button>
+            <button type="submit" class="save_button">Uložit</button>
+          </div>
+        </form>
+      </div>
+
+    </main>
+
+  </body>
+
+</html>

@@ -1,0 +1,12 @@
+/* vlastnosti specifické pro departments_buildings_types.html */
+
+/* spojení nadpisů tabulek s tabulkami pod nimi */
+.header_inside_main {
+  padding-bottom: 0;
+}
+
+.table_card {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-top-width: 0;
+}

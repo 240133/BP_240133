@@ -1,0 +1,21 @@
+/* vlastnosti specifické pro device_detail.html */
+
+
+/* změní vzhled řádků card_row z cards.css v kartách základní údaje,
+umístění a komponenty. Řádky mají větší mezery (padding 10px místo
+6px) a je přidán spodní rámeček pro vizuální oddělení řádků. */
+.card_row {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #e5e7eb;
+}
+
+/* změní barvu popisků v řádcích karet základní údaje,
+umístění a komponenty na šedou, aby se odlišily od hodnot.
+Příklad: popisek model v kartě základní údaje je šedý,
+hodnota EliteDesk 800 G9 je černá. */
+.card_row_grey_span {
+  color: grey;
+}
