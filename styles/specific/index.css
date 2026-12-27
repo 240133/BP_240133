@@ -1,6 +1,6 @@
 /* vlastnosti specifické pro index.html (přihlašovací stránka) */
 
-/* pro vycentrování obsahu je použit display: flex s 
+/* pro vycentrování obsahu je použit display: flex s
 justify-content: center; a align-items: center. Padding-top odsazuje
 obsah od pevného záhlaví, padding-bottom od patičky */
 body {
@@ -15,7 +15,7 @@ body {
   background-color: #f7f8fa;
 }
 
-/* kontejner pro nadpis: "systém pro evidenci zařízení, sítí a 
+/* kontejner pro nadpis: "systém pro evidenci zařízení, sítí a
 DNS domén" a přihlašovací okno */
 .main_container {
   display: flex;
@@ -44,7 +44,7 @@ DNS domén" a přihlašovací okno */
   padding: 30px;
   background-color: white;
   border-radius: 15px;
-  /* X, Y, rozmazání (blur), roztažení (spread), barva. V tomto 
+  /* X, Y, rozmazání (blur), roztažení (spread), barva. V tomto
   případě je stín rozmazaný, posunutý dolů, bez roztažení */
   box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.2);
 }

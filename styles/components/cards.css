@@ -12,8 +12,8 @@ je jedna karta. Rozložení více karet vedle sebe je v layout.css */
   border-color: #e5e7eb;
 }
 
-/* prázdná neviditelná karta bez obsahu a pozadí. Slouží jen k vyplnění 
-místa vedle viditelných karet, aby nebyly přes celou šířku. Padding je 
+/* prázdná neviditelná karta bez obsahu a pozadí. Slouží jen k vyplnění
+místa vedle viditelných karet, aby nebyly přes celou šířku. Padding je
 stejný jako u .card, aby měly všechny karty v řádku stejnou šířku.
 Rozložení více neviditelných karet vedle sebe je v layout.css. */
 .empty_invisible_card {

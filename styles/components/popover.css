@@ -14,7 +14,7 @@ např. změna konce předplatného na stránce vyžadující pozornost */
   background-color: rgba(0, 0, 0, 0.4);
 }
 
-/* nadpis okna, např. „Konec předplatného“ */
+/* nadpis okna, např. "Konec předplatného" */
 .popover_title {
   font-size: 17px;
   font-weight: bold;
